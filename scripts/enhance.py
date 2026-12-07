@@ -785,6 +785,17 @@ def step_depunct(segments: list[dict], config: dict) -> list[dict]:
         text = re.sub(rf'(?<![0-9])({PUNCT})([{CJK_RANGES}])', r' \2', text)
         if config.get("dot_preserve", True):
             text = dot_re.sub(" ", text)
+        # 句首/句末标点不依赖相邻字符：中文 cue 里「Harmonic,」「dt。」同样要清。
+        # 纯代码/纯英文 cue 只清 CJK 句末标点，不动 Visuals.py, 这类行尾 ASCII。
+        stripped = re.sub(r'[。！？，、；：…～]+$', '', text)
+        if stripped.strip():
+            text = stripped
+        if re.search(r'[\u4e00-\u9fff]', text):
+            stripped = re.sub(
+                r'^[，。！？、；：,.!?;:…～]+|[，。！？、；：,.!?;:…～]+$', '', text
+            )
+            if stripped.strip():
+                text = stripped
         text = re.sub(r'[ \t]+', ' ', text)
 
         # Fix CJK-Latin boundaries exposed by punctuation removal
