@@ -2,7 +2,7 @@
 name: srt-enhancer
 description: 优化或校正已有 SRT 字幕，或将字幕重断句为 9:16 竖屏短行。用于去口癖、ASR 纠错、术语与混排规范化；不用于音视频转录或字幕翻译。
 allowed-tools: [Read, Write, Edit, Glob, Grep, Bash, WebFetch, Question]
-version: 1.0.0
+version: 1.0.1
 ---
 
 # SRT Enhancer
