@@ -1,0 +1,249 @@
+{
+  "schema": "srte-pack/v1",
+  "id": "texturing",
+  "name": "材质贴图（Substance 3D / Photoshop）",
+  "keywords": [
+    "substance",
+    "painter",
+    "designer",
+    "sampler",
+    "pbr",
+    "贴图",
+    "texture",
+    "material",
+    "smart material",
+    "anchor point",
+    "uv tile",
+    "fill layer",
+    "generator",
+    "smart mask",
+    "export template",
+    "texture set",
+    "channel pack",
+    "mesh map",
+    "curvature map",
+    "position map",
+    "thickness map",
+    "udim",
+    "baking",
+    "烘焙",
+    "alchemist",
+    "stager",
+    "paint mesh",
+    "dynamic material",
+    "base color",
+    "roughness",
+    "metallic",
+    "normal map",
+    "height map",
+    "曲率",
+    "高度图",
+    "法线贴图",
+    "photoshop",
+    "layer mask",
+    "adjustment layer",
+    "blending mode",
+    "brush tool",
+    "smart object",
+    "selection",
+    "pen tool",
+    "hue saturation",
+    "curves",
+    "levels",
+    "filter",
+    "color balance",
+    "dodge and burn",
+    "clone stamp",
+    "content aware",
+    "layer style",
+    "gradient",
+    "channel",
+    "camera raw",
+    "蒙版",
+    "图层",
+    "笔刷",
+    "曲线",
+    "色相",
+    "饱和度",
+    "色彩平衡",
+    "混合模式",
+    "智能对象"
+  ],
+  "search_context": "Substance 3D texturing software Adobe",
+  "corrections": {
+    "anger point": {
+      "to": "Anchor Point",
+      "note": "Substance Painter 锚点系统"
+    },
+    "blend mode": {
+      "to": "Blending Mode",
+      "note": "混合模式"
+    },
+    "camera row": {
+      "to": "Camera Raw",
+      "note": "原始照片处理插件"
+    },
+    "content aware": {
+      "to": "Content-Aware",
+      "note": "内容识别填充"
+    },
+    "curvy ture": {
+      "to": "Curvature Map",
+      "note": "曲率贴图"
+    },
+    "desiner": {
+      "to": "Designer",
+      "note": "Substance 3D Designer 节点材质工具"
+    },
+    "dodge and burn": {
+      "to": "Dodge & Burn",
+      "note": "加深减淡局部调整技术"
+    },
+    "feel layer": {
+      "to": "Fill Layer",
+      "note": "填充图层"
+    },
+    "gradiant": {
+      "to": "Gradient",
+      "note": "渐变工具（拼写错误）"
+    },
+    "hight map": {
+      "to": "Height Map",
+      "note": "高度贴图"
+    },
+    "hue saturation": {
+      "to": "Hue",
+      "note": "色相/饱和度调整"
+    },
+    "norm map": {
+      "to": "Normal Map",
+      "note": "法线贴图"
+    },
+    "pain mesh": {
+      "to": "Paint Mesh",
+      "note": "网格绘制模式"
+    },
+    "photo shop": {
+      "to": "Photoshop",
+      "note": "空格修正"
+    },
+    "ps": {
+      "to": "Photoshop",
+      "note": "常见缩写"
+    },
+    "smart mass": {
+      "to": "Smart Mask",
+      "note": "智能蒙版（发音相似）"
+    },
+    "sub stance": {
+      "to": "Substance 3D",
+      "note": "发音相似"
+    },
+    "substance": {
+      "to": "Substance 3D",
+      "note": "发音相似"
+    },
+    "u dim": {
+      "to": "UDIM",
+      "note": "UV 瓷砖编号工作流"
+    },
+    "哄培": {
+      "to": "烘焙",
+      "note": "baking，常见同音字混淆"
+    },
+    "朦版": {
+      "to": "蒙版",
+      "note": "Mask，常见错字"
+    },
+    "法形贴图": {
+      "to": "法线贴图",
+      "note": "normal map，常见误写"
+    },
+    "烘培": {
+      "to": "烘焙",
+      "note": "baking，常见同音字混淆"
+    },
+    "蒙板": {
+      "to": "蒙版",
+      "note": "Mask，常见错字"
+    }
+  },
+  "casing": {
+    "designer": "Designer",
+    "megascans": "Megascans",
+    "painter": "Painter",
+    "photoshop": "Photoshop",
+    "ps": "PS",
+    "sampler": "Sampler",
+    "substance": "Substance"
+  },
+  "known_correct": [],
+  "contextual": {},
+  "glosses": {
+    "Adjustment Layer": "调整图层",
+    "Arnold": "渲染器",
+    "Baking": "低模→高模烘焙通道",
+    "Blender": "三维建模软件",
+    "Blending Mode": "混合模式",
+    "Blueprint": "蓝图可视化脚本",
+    "Brush Tool": "画笔工具",
+    "Camera Raw": "原始照片处理插件",
+    "Channel": "通道面板（RGB/Alpha）",
+    "Channel Pack": "通道打包",
+    "Chaos Physics": "物理破坏系统",
+    "Claude": "AI 助手",
+    "Clone Stamp": "仿制图章工具",
+    "Color Balance": "色彩平衡",
+    "ComfyUI": "节点式 AI 生成工具",
+    "Content-Aware": "内容识别填充",
+    "Curvature Map": "曲率贴图",
+    "Curves": "曲线调色工具",
+    "Cycles": "路径追踪渲染器",
+    "Dodge & Burn": "加深减淡局部调整技术",
+    "Dynamic Material": "动态材质",
+    "Eevee": "实时渲染引擎",
+    "Fill Layer": "填充图层",
+    "Filter": "滤镜效果",
+    "Geometry Nodes": "几何节点",
+    "Grease Pencil": "蜡笔 2D/3D 动画工具",
+    "Height Map": "高度贴图",
+    "Houdini": "特效与程序化建模软件",
+    "Hue": "色相/饱和度调整",
+    "Hypergraph": "超级图表",
+    "Hypershade": "材质编辑器",
+    "Keyframe": "关键帧",
+    "Layer Mask": "图层蒙版",
+    "Layer Style": "图层样式（阴影/发光/浮雕）",
+    "Levels": "色阶调整",
+    "Lumen": "动态全局光照与反射系统",
+    "Maya": "三维动画软件",
+    "Mesh Map": "网格贴图（法线/曲率/位置/厚度）",
+    "Metahuman": "高保真数字人",
+    "Nanite": "虚拟化微多边形几何系统",
+    "Niagara": "视觉特效粒子系统",
+    "Normal Map": "法线贴图",
+    "Nuke": "合成软件",
+    "Paint Mesh": "网格绘制模式",
+    "Pen Tool": "钢笔路径工具",
+    "Photoshop": "图像处理软件",
+    "Playblast": "播放预览",
+    "Position Map": "位置贴图",
+    "PureRef": "参考图管理工具",
+    "Python": "编程语言",
+    "Saturation": "色相/饱和度调整",
+    "Selection": "选区工具",
+    "Smart Object": "智能对象",
+    "Substance 3D": "材质贴图软件",
+    "Substance 3D Designer": "节点材质设计软件",
+    "Substance 3D Painter": "材质绘制软件",
+    "Substance 3D Sampler": "材质采集软件",
+    "Substance 3D Stager": "场景布景软件",
+    "TapNow": "AI 生图工具",
+    "Texture Set": "纹理集",
+    "Thickness Map": "厚度贴图",
+    "UDIM": "UV 瓷砖编号工作流",
+    "Unreal Engine": "虚幻引擎",
+    "ZBrush": "数字雕刻软件",
+    "polyCube": "多边形立方体"
+  }
+}

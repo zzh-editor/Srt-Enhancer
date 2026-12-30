@@ -1,0 +1,19 @@
+{
+  "positive": [
+    "优化这个字幕文件 raw_transcript.srt",
+    "帮我增强这份 SRT，主要是 Maya 课程",
+    "清理字幕里的口癖并统一术语大小写",
+    "校对这份已有字幕的识别错误并清理标点",
+    "把这份 video-transcribe 字幕块合并、按语义断句，用同目录 words.json",
+    "把字幕按语义重新断句并合并过碎的字幕块",
+    "enhance this SRT file, fix ASR terms, cleanup punctuation and merge cues"
+  ],
+  "negative": [
+    "把这个视频转成字幕",
+    "把这段音频转录成 SRT",
+    "把这份字幕翻译成英文",
+    "做个 9:16 竖屏字幕版本",
+    "把字幕烧录进视频",
+    "下载这个视频并生成字幕"
+  ]
+}

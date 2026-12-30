@@ -1,0 +1,297 @@
+{
+  "schema": "srte-pack/v1",
+  "id": "realtime-game",
+  "name": "实时与游戏（Unreal Engine / 游戏行业）",
+  "keywords": [
+    "unreal engine",
+    "ue5",
+    "ue",
+    "blueprint",
+    "nanite",
+    "lumen",
+    "world partition",
+    "metahuman",
+    "niagara",
+    "chaos physics",
+    "sequencer",
+    "control rig",
+    "animation blueprint",
+    "game mode",
+    "behavior tree",
+    "level blueprint",
+    "landscape",
+    "material instance",
+    "skeletal mesh",
+    "virtual shadow map",
+    "render target",
+    "post process",
+    "volumetric fog",
+    "虚幻",
+    "蓝图",
+    "关卡蓝图",
+    "动画蓝图",
+    "材质蓝图",
+    "行为树",
+    "粒子系统",
+    "rookies",
+    "concept art",
+    "keyframe",
+    "paint over",
+    "overwatch",
+    "game art",
+    "artstation",
+    "game jam",
+    "prototype",
+    "playtest",
+    "art style",
+    "turn around",
+    "silhouette",
+    "color palette",
+    "mood board",
+    "world building",
+    "narrative design",
+    "game design document",
+    "gdd",
+    "tech art",
+    "technical artist",
+    "shader",
+    "hlsl",
+    "glsl",
+    "polygon count",
+    "optimization",
+    "概念设计",
+    "角色设计",
+    "场景设计",
+    "色彩搭配",
+    "剪影",
+    "技术美术",
+    "游戏开发",
+    "资产管线",
+    "概念图",
+    "游戏测试"
+  ],
+  "search_context": "Unreal Engine 5 game development real-time rendering",
+  "corrections": {
+    "Art Centen": {
+      "to": "Art Center",
+      "note": "发音相似"
+    },
+    "Concept2": {
+      "to": "Concept Art",
+      "note": "发音相似"
+    },
+    "GDD": {
+      "to": "Game Design Document",
+      "note": "游戏设计文档"
+    },
+    "Owatch": {
+      "to": "Overwatch",
+      "note": "发音不完整"
+    },
+    "R Center": {
+      "to": "Art Center",
+      "note": "发音相似"
+    },
+    "RUKIES": {
+      "to": "Rookies",
+      "note": "大小写错误"
+    },
+    "Rookie Sim": {
+      "to": "Rookies",
+      "note": "误识别"
+    },
+    "anim bp": {
+      "to": "Animation Blueprint",
+      "note": "动画蓝图"
+    },
+    "blue print": {
+      "to": "Blueprint",
+      "note": "蓝图可视化脚本系统"
+    },
+    "design document": {
+      "to": "Game Design Document",
+      "note": "游戏设计文档"
+    },
+    "land scape": {
+      "to": "Landscape",
+      "note": "地形系统"
+    },
+    "level bp": {
+      "to": "Level Blueprint",
+      "note": "关卡蓝图"
+    },
+    "lu men": {
+      "to": "Lumen",
+      "note": "动态全局光照和反射系统"
+    },
+    "mat instance": {
+      "to": "Material Instance",
+      "note": "材质实例"
+    },
+    "meta human": {
+      "to": "MetaHuman",
+      "note": "高保真数字人框架"
+    },
+    "move board": {
+      "to": "Mood Board",
+      "note": "情绪板/视觉调性板"
+    },
+    "na nite": {
+      "to": "Nanite",
+      "note": "虚拟化微多边形几何系统"
+    },
+    "ni agra": {
+      "to": "Niagara",
+      "note": "视觉特效粒子系统"
+    },
+    "nigara": {
+      "to": "Niagara",
+      "note": "视觉特效粒子系统"
+    },
+    "plate test": {
+      "to": "Playtest",
+      "note": "游戏测试"
+    },
+    "play test": {
+      "to": "Playtest",
+      "note": "游戏测试"
+    },
+    "poly count": {
+      "to": "Polygon Budget",
+      "note": "面数预算优化"
+    },
+    "pro type": {
+      "to": "Prototype",
+      "note": "原型制作"
+    },
+    "skeleton mesh": {
+      "to": "Skeletal Mesh",
+      "note": "骨架网格体"
+    },
+    "tech art": {
+      "to": "Technical Artist",
+      "note": "技术美术师岗位"
+    },
+    "turn around": {
+      "to": "Turnaround",
+      "note": "角色转面设计"
+    },
+    "u e 5": {
+      "to": "UE5",
+      "note": "Unreal Engine 5，数字误识别"
+    },
+    "u15": {
+      "to": "UE5",
+      "note": "Unreal Engine 5，数字误识别"
+    },
+    "unreal": {
+      "to": "Unreal Engine",
+      "note": "虚幻引擎"
+    },
+    "vsm": {
+      "to": "Virtual Shadow Map",
+      "note": "虚拟阴影贴图"
+    },
+    "world part": {
+      "to": "World Partition",
+      "note": "世界分区流式加载"
+    },
+    "虚幻物引擎": {
+      "to": "虚幻5引擎",
+      "note": "发音相似"
+    }
+  },
+  "casing": {
+    "blockout": "Blockout",
+    "concept art": "Concept Art",
+    "concept artist": "Concept Artist",
+    "contrast": "Contrast",
+    "foliage": "Foliage",
+    "godot": "Godot",
+    "landscape": "Landscape",
+    "lumen": "Lumen",
+    "material": "Material",
+    "nanite": "Nanite",
+    "overwatch": "Overwatch",
+    "paint over": "Paint Over",
+    "rookies": "Rookies",
+    "texture": "Texture",
+    "ue5": "UE5",
+    "unity": "Unity",
+    "unreal": "Unreal",
+    "unreal engine": "Unreal Engine",
+    "world partition": "World Partition"
+  },
+  "known_correct": [
+    "Digital Fashion",
+    "EA",
+    "Game Art",
+    "Keyframe",
+    "Obsidian Entertainment",
+    "Remedy Entertainment",
+    "Rookies Award"
+  ],
+  "contextual": {},
+  "glosses": {
+    "Animation Blueprint": "动画蓝图",
+    "Arnold": "渲染器",
+    "Asset Pipeline": "资产制作管线",
+    "Behavior Tree": "行为树 AI 系统",
+    "Blender": "三维建模软件",
+    "Blueprint": "蓝图可视化脚本",
+    "Chaos Physics": "物理破坏系统",
+    "Claude": "AI 助手",
+    "Color Palette": "调色盘/配色方案",
+    "ComfyUI": "节点式 AI 生成工具",
+    "Concept Design": "概念设计阶段",
+    "Control Rig": "控制绑定系统",
+    "Cycles": "路径追踪渲染器",
+    "Eevee": "实时渲染引擎",
+    "Game Design Document": "游戏设计文档",
+    "Game Jam": "游戏开发节",
+    "Game Mode": "游戏模式规则类",
+    "Geometry Nodes": "几何节点",
+    "Grease Pencil": "蜡笔 2D/3D 动画工具",
+    "Houdini": "特效与程序化建模软件",
+    "Hypergraph": "超级图表",
+    "Hypershade": "材质编辑器",
+    "Keyframe": "关键帧",
+    "Landscape": "地形系统",
+    "Level Blueprint": "关卡蓝图",
+    "Lumen": "动态全局光照与反射系统",
+    "Material Blueprint": "材质编辑器",
+    "Material Instance": "材质实例",
+    "Maya": "三维动画软件",
+    "MetaHuman": "高保真数字人框架",
+    "Metahuman": "高保真数字人",
+    "Mood Board": "情绪板/视觉调性板",
+    "Nanite": "虚拟化微多边形几何系统",
+    "Niagara": "视觉特效粒子系统",
+    "Nuke": "合成软件",
+    "Photoshop": "图像处理软件",
+    "Playblast": "播放预览",
+    "Playtest": "游戏测试",
+    "Polygon Budget": "面数预算优化",
+    "Post Process": "后处理体积",
+    "Prototype": "原型制作",
+    "PureRef": "参考图管理工具",
+    "Python": "编程语言",
+    "Render Target": "渲染目标",
+    "Sequencer": "过场动画/关卡序列编辑器",
+    "Silhouette": "人物轮廓设计",
+    "Skeletal Mesh": "骨架网格体",
+    "Substance 3D": "材质贴图软件",
+    "Substance 3D Designer": "节点材质设计软件",
+    "Substance 3D Painter": "材质绘制软件",
+    "Substance 3D Sampler": "材质采集软件",
+    "Substance 3D Stager": "场景布景软件",
+    "TapNow": "AI 生图工具",
+    "Technical Artist": "技术美术师岗位",
+    "Turnaround": "角色转面设计",
+    "Unreal Engine": "虚幻引擎",
+    "Virtual Shadow Map": "虚拟阴影贴图",
+    "World Partition": "世界分区流式加载",
+    "ZBrush": "数字雕刻软件",
+    "polyCube": "多边形立方体"
+  }
+}

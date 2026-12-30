@@ -1,0 +1,1384 @@
+{
+  "schema": "srte-glossary/v1",
+  "terms": {
+    "16比9": {
+      "to": "16:9",
+      "note": "比例格式标准化"
+    },
+    "AEI": {
+      "to": "AI",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "Billy Eilish": {
+      "to": "Billie Eilish",
+      "note": "美国歌手；联网校准确认"
+    },
+    "BlendingAngleCorrectNomals": {
+      "to": "BlendAngleCorrectedNormals",
+      "note": "UE 官方节点；联网校准确认"
+    },
+    "Brain Storing": {
+      "to": "Brainstorming",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "Bstorming": {
+      "to": "Brainstorming",
+      "note": "用户确认修正"
+    },
+    "CLS": {
+      "to": "该",
+      "note": "应当；用户确认修正"
+    },
+    "CSBA": {
+      "to": "BCSA",
+      "note": "用户确认修正"
+    },
+    "Chad GPD": {
+      "to": "ChatGPT",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "Claw Simulation": {
+      "to": "Cloth Simulation",
+      "note": "布料模拟"
+    },
+    "Cloud": {
+      "to": "Cloud ⚠️仅上下文判断",
+      "note": "Cloud Shadow/Cloud Color 等 Unreal 术语不可误改为 Claude；用户确认修正"
+    },
+    "Cloud Code": {
+      "to": "Claude Code",
+      "note": "Anthropic AI 编程助手"
+    },
+    "Concen tration": {
+      "to": "Concentration",
+      "note": "用户确认修正（英文断词）"
+    },
+    "Corker": {
+      "to": "Claude",
+      "note": "用户确认修正"
+    },
+    "Coworker": {
+      "to": "Claude",
+      "note": "用户确认修正"
+    },
+    "DBA": {
+      "to": "地编",
+      "note": "场景地编 Level Design；用户确认修正"
+    },
+    "DBN": {
+      "to": "地编",
+      "note": "场景地编 Level Design；用户确认修正"
+    },
+    "DXX": {
+      "to": "DirectX",
+      "note": "法线贴图 OpenGL/DirectX 约定；用户确认修正"
+    },
+    "Dartmos": {
+      "to": "Dartmouth",
+      "note": "用户确认修正"
+    },
+    "Digital Art": {
+      "to": "Digital Arts",
+      "note": "用户确认修正（Dartmouth CS/DA 官方名）"
+    },
+    "D模": {
+      "to": "低模",
+      "note": "高模/低模语境；用户确认修正"
+    },
+    "EOS News": {
+      "to": "US News",
+      "note": "用户确认修正"
+    },
+    "Flat and Noble": {
+      "to": "Flatten Normal",
+      "note": "UE 官方节点；联网校准确认"
+    },
+    "GHub": {
+      "to": "GitHub",
+      "note": "用户确认修正"
+    },
+    "Germantically": {
+      "to": "dramatically",
+      "note": "ASR 误识别；联网校准确认"
+    },
+    "Hyper 3D Routing": {
+      "to": "Hyper3D Rodin",
+      "note": "带空格的 ASR 形式；用户确认修正"
+    },
+    "Hyper3D Routing": {
+      "to": "Hyper3D Rodin",
+      "note": "AI 3D 生成工具；用户确认修正"
+    },
+    "Hyper3D loading": {
+      "to": "Hyper3D Rodin",
+      "note": "AI 3D 生成工具；用户确认修正"
+    },
+    "Image 2 3D": {
+      "to": "Image To 3D",
+      "note": "AI 3D 工具；用户确认修正"
+    },
+    "KungfuUI": {
+      "to": "ComfyUI",
+      "note": "用户自定义名称，统一写法；用户确认修正"
+    },
+    "Letscape": {
+      "to": "Landscape",
+      "note": "Unreal Engine 地形工具"
+    },
+    "Maker your pass-through": {
+      "to": "Mask your pass-through",
+      "note": "Substance Painter 遮罩"
+    },
+    "Mamaset": {
+      "to": "Marmoset",
+      "note": "Marmoset Toolbag；用户确认修正"
+    },
+    "Mouse Shader": {
+      "to": "Moss Shader",
+      "note": "苔藓材质着色器"
+    },
+    "M乘A平方": {
+      "to": "M乘A (F=ma)",
+      "note": "牛顿第二定律"
+    },
+    "OLA": {
+      "to": "Euler / Euler method",
+      "note": "欧拉积分法；Euler 发音 ASR 误识别"
+    },
+    "OPJ": {
+      "to": "obj",
+      "note": "Gaea 地形教学；ASR 误识别；用户确认修正"
+    },
+    "Ola method": {
+      "to": "Euler / Euler method",
+      "note": "欧拉积分法；Euler 发音 ASR 误识别"
+    },
+    "Overline Integrator": {
+      "to": "Euler Integrator",
+      "note": "欧拉积分器误识别"
+    },
+    "PAN": {
+      "to": "Panner",
+      "note": "材质节点 Panner；用户确认修正（注意不匹配 panner 全词）"
+    },
+    "PBI": {
+      "to": "PBR",
+      "note": "单处遗漏；用户确认修正"
+    },
+    "Parent Constrain": {
+      "to": "Parent Constraint ⚠️仅上下文判断",
+      "note": "与已正确的 \"Parent Constraint\" 子串自匹配会产出 Constraintt，不进自动表，交由 AI 层按语境处理"
+    },
+    "Pico": {
+      "to": "pickle",
+      "note": "Python pickle 二进制序列化；官方文档确认；用户确认修正"
+    },
+    "Post-Positive Volume": {
+      "to": "Post Process Volume",
+      "note": "后处理体积；用户确认修正"
+    },
+    "Retracing Shadow": {
+      "to": "Ray Tracing Shadow",
+      "note": "光线追踪阴影；用户确认修正"
+    },
+    "Semi-Implaced OLA": {
+      "to": "semi-implicit Euler",
+      "note": "半隐式欧拉积分"
+    },
+    "SubsetPinter": {
+      "to": "Substance 3D Painter",
+      "note": "ASR 拼写变形；用户确认修正"
+    },
+    "Tab Now": {
+      "to": "TapNow",
+      "note": "AI 生图工具；Tab Now 为 Tap Now 的 ASR 变体"
+    },
+    "Tecture": {
+      "to": "Texture",
+      "note": "Substance 贴图语境；用户确认"
+    },
+    "Titan光": {
+      "to": "天光",
+      "note": "Skylight ASR 错误；用户确认修正"
+    },
+    "Trap idus muscle": {
+      "to": "trapezius muscle",
+      "note": "联网校准+用户确认修正"
+    },
+    "Trapidus muscle": {
+      "to": "trapezius muscle",
+      "note": "联网校准+用户确认修正"
+    },
+    "Twater Normal": {
+      "to": "T_Water Normal",
+      "note": "贴图命名；用户确认修正"
+    },
+    "TypeNode": {
+      "to": "TapNow",
+      "note": "AI 生图工具；用户确认修正"
+    },
+    "T图": {
+      "to": "贴图",
+      "note": "贴图 ASR 简写；用户确认修正"
+    },
+    "T式艺术学院": {
+      "to": "蒂施艺术学院",
+      "note": "用户确认修正"
+    },
+    "U-Pin": {
+      "to": "UPenn",
+      "note": "用户确认修正"
+    },
+    "UBI": {
+      "to": "UV",
+      "note": "坐标误识别；用户确认修正"
+    },
+    "UE无引擎": {
+      "to": "UE5引擎",
+      "note": "UE5 发音误识别；用户确认修正"
+    },
+    "XGBT": {
+      "to": "ChatGPT",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "acceptance designer": {
+      "to": "Substance Designer",
+      "note": "ASR 变形；用户确认修正"
+    },
+    "added valuation": {
+      "to": "added variation",
+      "note": "增加的变化；用户确认修正"
+    },
+    "attribute effects": {
+      "to": "attribute affects",
+      "note": "Maya API attributeAffects"
+    },
+    "back一下": {
+      "to": "Bake 一下",
+      "note": "baking 操作，区别于文件夹名 back；用户确认修正"
+    },
+    "blendblend": {
+      "to": "Blend",
+      "note": "发音重叠；用户确认修正"
+    },
+    "block out": {
+      "to": "Blockout",
+      "note": "用户确认修正（Epic 官方文档，UE Level Blockout 白盒）"
+    },
+    "calculateGiggo": {
+      "to": "calculateJiggle",
+      "note": "jiggle 抖动效果"
+    },
+    "chat gpt": {
+      "to": "ChatGPT",
+      "note": "产品名称；用户确认"
+    },
+    "chatpdt": {
+      "to": "ChatGPT",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "cloud": {
+      "to": "Claude",
+      "note": "Anthropic AI 助手"
+    },
+    "cloud skills": {
+      "to": "Claude skills",
+      "note": "用户确认修正"
+    },
+    "cloudshadowopacity": {
+      "to": "Cloud Shadow Opacity",
+      "note": "材质节点属性；用户确认修正"
+    },
+    "colle ction": {
+      "to": "collection",
+      "note": "英文断词；用户确认"
+    },
+    "color nuts": {
+      "to": "Color LUTs",
+      "note": "调色 LUT；用户确认修正"
+    },
+    "confi": {
+      "to": "ComfyUI",
+      "note": "文件夹名；用户确认修正"
+    },
+    "constraintl": {
+      "to": "constraint",
+      "note": "ASR 拼写错误；用户确认修正"
+    },
+    "constrain的一个node": {
+      "to": "constraint的一个node",
+      "note": "约束节点；用户确认修正"
+    },
+    "controld": {
+      "to": "Ctrl+D",
+      "note": "快捷键；用户确认修正"
+    },
+    "ctrl c": {
+      "to": "Ctrl+C",
+      "note": "快捷键；用户确认修正"
+    },
+    "ctrl e": {
+      "to": "Ctrl+E",
+      "note": "快捷键；用户确认修正"
+    },
+    "ctrl v": {
+      "to": "Ctrl+V",
+      "note": "快捷键；用户确认修正"
+    },
+    "ctrle": {
+      "to": "Ctrl+E",
+      "note": "快捷键；用户确认修正"
+    },
+    "damaged spring harmonic": {
+      "to": "damped spring harmonic",
+      "note": "阻尼弹簧简谐运动"
+    },
+    "damp spring simple motion": {
+      "to": "damped spring simple motion",
+      "note": "阻尼弹簧简谐运动"
+    },
+    "data t": {
+      "to": "delta t / delta time",
+      "note": "delta 时间步长"
+    },
+    "data time": {
+      "to": "delta t / delta time",
+      "note": "delta 时间步长"
+    },
+    "delatime": {
+      "to": "delta t / delta time",
+      "note": "delta 时间步长"
+    },
+    "dnd": {
+      "to": "data node",
+      "note": "精校对照确认（Maya 数据节点，非 DNS），原推断 DNS 已纠正"
+    },
+    "entcomponent mask": {
+      "to": "ComponentMask",
+      "note": "UE 官方节点；用户确认修正"
+    },
+    "envavage target point": {
+      "to": "initial target point",
+      "note": "初始目标点误识别"
+    },
+    "envegage target point": {
+      "to": "initial target point",
+      "note": "初始目标点误识别"
+    },
+    "eve": {
+      "to": "EV",
+      "note": "曝光值 EV；用户确认修正"
+    },
+    "explore texture": {
+      "to": "export Texture",
+      "note": "Substance/Maya 导出操作；用户确认修正"
+    },
+    "flattenness": {
+      "to": "flatness",
+      "note": "材质节点属性；用户确认修正"
+    },
+    "force（上传 context）": {
+      "to": "Perforce",
+      "note": "用户确认修正"
+    },
+    "gigaboint": {
+      "to": "jiggle joint",
+      "note": "Maya 动力学 Joint"
+    },
+    "gigaboint update": {
+      "to": "jiggle joint update",
+      "note": "Maya 动力学 Joint"
+    },
+    "giggle": {
+      "to": "jiggle",
+      "note": "jiggle 抖动效果"
+    },
+    "giggle amount": {
+      "to": "jiggle amount",
+      "note": "jiggle 抖动效果"
+    },
+    "infine": {
+      "to": "influence",
+      "note": "Maya 蒙皮课；骨骼对顶点的影响（shadow weights）；用户确认修正"
+    },
+    "inlinear": {
+      "to": "linear",
+      "note": "线性插值"
+    },
+    "john": {
+      "to": "joint",
+      "note": "关节链误识别"
+    },
+    "join chain": {
+      "to": "joint chain",
+      "note": "关节链误识别"
+    },
+    "joint chian": {
+      "to": "joint chain",
+      "note": "关节链 ASR 拼写；用户确认修正"
+    },
+    "keychain": {
+      "to": "Keyframe",
+      "note": "用户确认修正"
+    },
+    "leasing": {
+      "to": "listing",
+      "note": "语境为路径项枚举（listing）；用户确认修正"
+    },
+    "lex": {
+      "to": "lux",
+      "note": "光照单位 lux；用户确认修正"
+    },
+    "linear的interplay": {
+      "to": "linear的插值(lerp)",
+      "note": "linear interpolation"
+    },
+    "maskcompon": {
+      "to": "ComponentMask",
+      "note": "UE 官方节点；用户确认修正"
+    },
+    "mc.create node": {
+      "to": "mc.createNode",
+      "note": "Maya cmds API 联网确认"
+    },
+    "mean": {
+      "to": "Min",
+      "note": "材质节点 Min，发音误识别；用户确认修正"
+    },
+    "mouse cliff": {
+      "to": "moss cliff",
+      "note": "苔藓悬崖岩石"
+    },
+    "move board": {
+      "to": "mood board",
+      "note": "情绪板；用户确认修正"
+    },
+    "mumset": {
+      "to": "Marmoset",
+      "note": "Marmoset Toolbag；用户确认修正"
+    },
+    "muscle region": {
+      "to": "muscle origin",
+      "note": "Maya 术语一致性（origin/insertion/center），联网确认"
+    },
+    "nano bananapro": {
+      "to": "Nano Banana Pro",
+      "note": "Google 图像生成模型；官方名称核对，用户确认"
+    },
+    "negative": {
+      "to": "Native",
+      "note": "Rodin Gen 材质模式；用户确认修正"
+    },
+    "next": {
+      "to": "Legacy",
+      "note": "Rodin Gen 材质模式；用户确认修正"
+    },
+    "nomal tiling": {
+      "to": "Normal Tiling",
+      "note": "材质节点名；用户确认修正"
+    },
+    "normalintensity": {
+      "to": "Normal Intensity",
+      "note": "材质节点属性；用户确认修正"
+    },
+    "orla method": {
+      "to": "Euler / Euler method",
+      "note": "欧拉积分法；Euler 发音 ASR 误识别"
+    },
+    "outline": {
+      "to": "Outliner",
+      "note": "Maya 大纲面板；用户确认修正"
+    },
+    "p cube 1": {
+      "to": "pCube1",
+      "note": "Maya 多边形立方体命名；用户确认修正"
+    },
+    "p cube1": {
+      "to": "pCube1",
+      "note": "Maya 多边形立方体命名；用户确认修正"
+    },
+    "panel": {
+      "to": "Panner",
+      "note": "材质节点 Panner；用户确认修正（注意不匹配 panner 全词）"
+    },
+    "panelpan": {
+      "to": "Panner",
+      "note": "材质节点 Panner；用户确认修正（注意不匹配 panner 全词）"
+    },
+    "people joint": {
+      "to": "pivot joint",
+      "note": "Maya 枢轴关节"
+    },
+    "picoobject": {
+      "to": "pickle object",
+      "note": "pickle 语境，用户确认"
+    },
+    "police": {
+      "to": "poly",
+      "note": "上下文为 Substance 材质"
+    },
+    "primiton": {
+      "to": "Parameter",
+      "note": "材质节点 Parameter；用户确认修正"
+    },
+    "protab": {
+      "to": "prototype",
+      "note": "原型"
+    },
+    "reduit": {
+      "to": "redo",
+      "note": "Maya 编程课；redo 与 undo 成对（撤销/重做）；用户确认修正"
+    },
+    "room matrix": {
+      "to": "root matrix",
+      "note": "根矩阵误识别"
+    },
+    "rule matrix": {
+      "to": "root matrix",
+      "note": "根矩阵误识别"
+    },
+    "s tylist game": {
+      "to": "stylized game",
+      "note": "用户确认修正"
+    },
+    "sackling": {
+      "to": "setClean",
+      "note": "Maya API setClean 方法"
+    },
+    "semi-implicit OLA": {
+      "to": "semi-implicit Euler",
+      "note": "半隐式欧拉积分"
+    },
+    "shirred material": {
+      "to": "shared material",
+      "note": "共用材质；用户确认修正"
+    },
+    "smooth step": {
+      "to": "SmoothStep",
+      "note": "材质节点；用户确认修正"
+    },
+    "speedxspeedy": {
+      "to": "SpeedX SpeedY",
+      "note": "参数名；用户确认修正"
+    },
+    "stevenness": {
+      "to": "stiffness",
+      "note": "刚度（弹簧系数）"
+    },
+    "stickness": {
+      "to": "stiffness",
+      "note": "刚度（弹簧系数）"
+    },
+    "streams uv": {
+      "to": "Straighten UV",
+      "note": "Maya UV 拉直命令；用户确认修正"
+    },
+    "substance printer": {
+      "to": "Substance 3D Painter",
+      "note": "Adobe 贴图软件；用户确认"
+    },
+    "surface valuation": {
+      "to": "surface variation",
+      "note": "表面变化；用户确认修正"
+    },
+    "t-noise": {
+      "to": "T_Noise",
+      "note": "贴图命名；用户确认修正"
+    },
+    "tacture": {
+      "to": "Texture",
+      "note": "贴图；用户确认修正"
+    },
+    "target of that matrix": {
+      "to": "target offset matrix",
+      "note": "目标偏移矩阵"
+    },
+    "terrible texture": {
+      "to": "tileable texture",
+      "note": "可平铺贴图；用户确认修正"
+    },
+    "text coordinate": {
+      "to": "Texture Coordinate",
+      "note": "材质节点名；用户确认修正"
+    },
+    "trap esius muscles": {
+      "to": "trapezius muscles",
+      "note": "联网校准+用户确认修正"
+    },
+    "trapesius muscles": {
+      "to": "trapezius muscles",
+      "note": "联网校准+用户确认修正"
+    },
+    "trapiece": {
+      "to": "trapezius muscle",
+      "note": "联网校准+用户确认修正"
+    },
+    "trip licitmask": {
+      "to": "trapezius",
+      "note": "精校对照（「再解析成这 trapezius」ASR 严重变形）"
+    },
+    "turn sheet": {
+      "to": "trim sheet",
+      "note": "环境美术贴图条术语（trim sheet/trim texture）；用户确认修正"
+    },
+    "turnsheet": {
+      "to": "trim sheet",
+      "note": "环境美术贴图条术语（trim sheet/trim texture）；用户确认修正"
+    },
+    "type down": {
+      "to": "TapNow",
+      "note": "剩余未匹配项；用户确认修正"
+    },
+    "undoit": {
+      "to": "undo it",
+      "note": "Maya 编程课；redo 与 undo 成对（撤销/重做）；用户确认修正"
+    },
+    "一万停电": {
+      "to": "停电",
+      "note": "电脑崩溃；用户确认修正"
+    },
+    "一万司机": {
+      "to": "死机",
+      "note": "电脑崩溃；用户确认修正"
+    },
+    "一本亏本": {
+      "to": "一笔亏本",
+      "note": "用户确认修正"
+    },
+    "丁达尔效果": {
+      "to": "丁达尔效应",
+      "note": "Tyndall effect；用户确认修正"
+    },
+    "下招": {
+      "to": "校招",
+      "note": "校园招聘 ASR 误识别；用户确认修正"
+    },
+    "下滑线": {
+      "to": "下划线",
+      "note": "underscore；用户确认修正"
+    },
+    "不同的种石头": {
+      "to": "不同的石头",
+      "note": "口语冗余；用户确认修正"
+    },
+    "不懂时代": {
+      "to": "不同时代",
+      "note": "场景 critique，发音相似；用户确认修正"
+    },
+    "两把外面的这个": {
+      "to": "然后把外面的这个",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "乡边分校": {
+      "to": "香槟分校",
+      "note": "用户确认修正"
+    },
+    "事业观": {
+      "to": "世界观",
+      "note": "用户确认修正"
+    },
+    "二期Four": {
+      "to": "27 Fall",
+      "note": "用户确认修正"
+    },
+    "二阶导数用lambda平方": {
+      "to": "二阶导得lambda平方",
+      "note": "二阶导特征方程"
+    },
+    "五几天": {
+      "to": "我这几天",
+      "note": "用户确认修正"
+    },
+    "交散": {
+      "to": "焦散",
+      "note": "caustics；用户确认修正"
+    },
+    "亲眼的": {
+      "to": "亲眼",
+      "note": "亲眼看到；用户确认修正"
+    },
+    "人事": {
+      "to": "人生",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "以维护是最重要的": {
+      "to": "易维护 是最重要的",
+      "note": "精校对照（断句同步为「…简单 易维护」"
+    },
+    "仿星": {
+      "to": "法线",
+      "note": "normal，法线贴图语境；用户确认修正"
+    },
+    "仿线": {
+      "to": "法线",
+      "note": "normal，法线贴图语境；用户确认修正"
+    },
+    "优异": {
+      "to": "游戏",
+      "note": "用户确认修正"
+    },
+    "但是对我我上班的人": {
+      "to": "但是对于我们上班的人",
+      "note": "ASR 重复字，用户确认"
+    },
+    "低编": {
+      "to": "地编",
+      "note": "用户确认修正"
+    },
+    "作品级": {
+      "to": "作品集",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "你一看到我这里": {
+      "to": "你可以看到我这里",
+      "note": "精校对照"
+    },
+    "你可以列为它": {
+      "to": "你可以理解为它",
+      "note": "ASR 错别字，用户确认"
+    },
+    "促尼": {
+      "to": "阻尼系统",
+      "note": "damping system"
+    },
+    "偏激的格式": {
+      "to": "PNG 格式",
+      "note": "发音相似；用户确认修正"
+    },
+    "光于": {
+      "to": "关于",
+      "note": "用户确认修正"
+    },
+    "光学": {
+      "to": "光照",
+      "note": "lighting；用户确认修正"
+    },
+    "光折": {
+      "to": "光照",
+      "note": "lighting；用户确认修正"
+    },
+    "入屏": {
+      "to": "入门",
+      "note": "用户确认修正"
+    },
+    "全波A": {
+      "to": "AAA",
+      "note": "Triple-A，统一写 AAA；用户确认修正"
+    },
+    "再给就是一个方向": {
+      "to": "再给大家就是一个方向",
+      "note": "精校对照"
+    },
+    "冲破发挥一下自己想法": {
+      "to": "充分发挥一下自己的想法",
+      "note": "虚幻插件开发教程；ASR 误识别；用户确认修正"
+    },
+    "减斜": {
+      "to": "阻尼系数",
+      "note": "damping coefficient"
+    },
+    "出版": {
+      "to": "出图",
+      "note": "概念图出图；用户确认修正"
+    },
+    "十几个遍体": {
+      "to": "十几个变体",
+      "note": "用户确认修正"
+    },
+    "半引式": {
+      "to": "半隐式",
+      "note": "半隐式欧拉"
+    },
+    "半影式": {
+      "to": "半隐式",
+      "note": "半隐式欧拉"
+    },
+    "半影视": {
+      "to": "半隐式",
+      "note": "半隐式欧拉"
+    },
+    "半显示": {
+      "to": "半隐式",
+      "note": "半隐式欧拉"
+    },
+    "半隐士": {
+      "to": "半隐式",
+      "note": "半隐式欧拉"
+    },
+    "半隐性": {
+      "to": "半隐式",
+      "note": "半隐式欧拉"
+    },
+    "协律": {
+      "to": "斜率",
+      "note": "slope"
+    },
+    "南卫理工会": {
+      "to": "南卫理公会",
+      "note": "用户确认修正（SMU 标准译名）"
+    },
+    "原住期": {
+      "to": "圆柱体",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "原柱体": {
+      "to": "圆柱体",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "原著体": {
+      "to": "圆柱体",
+      "note": "基本几何体；用户确认修正"
+    },
+    "反线": {
+      "to": "法线",
+      "note": "normal 方向；用户确认修正"
+    },
+    "反腐归真": {
+      "to": "返璞归真",
+      "note": "成语错别字，用户确认"
+    },
+    "反补归真": {
+      "to": "返璞归真",
+      "note": "成语错别字，用户确认"
+    },
+    "发型": {
+      "to": "法线",
+      "note": "normal，法线贴图语境；用户确认修正"
+    },
+    "发现": {
+      "to": "法线",
+      "note": "normal，法线贴图语境；用户确认修正"
+    },
+    "发线": {
+      "to": "法线",
+      "note": "normal，法线贴图语境；用户确认修正"
+    },
+    "叮答儿": {
+      "to": "丁达尔效应",
+      "note": "Tyndall effect；用户确认修正"
+    },
+    "可以跟我讨论一下": {
+      "to": "也可以跟我讨论一下",
+      "note": "精校对照"
+    },
+    "向滑线": {
+      "to": "下划线",
+      "note": "underscore；用户确认修正"
+    },
+    "国内的一天大厂": {
+      "to": "国内的一家大厂",
+      "note": "用户确认修正"
+    },
+    "地边": {
+      "to": "地编",
+      "note": "场景地编 Level Design；用户确认修正"
+    },
+    "地边港": {
+      "to": "地编岗",
+      "note": "地编岗位 ASR 误识别；用户确认修正"
+    },
+    "复旅行每块岩石中的接缝": {
+      "to": "修复每块岩石中的接缝",
+      "note": "虚幻插件开发教程；ASR 误识别；用户确认修正"
+    },
+    "多报脸学校": {
+      "to": "多报两所学校",
+      "note": "用户确认修正"
+    },
+    "大肠都在用": {
+      "to": "大厂都在用",
+      "note": "用户确认修正"
+    },
+    "奥米卡": {
+      "to": "欧米伽",
+      "note": "omega / omega0"
+    },
+    "奥米卡0": {
+      "to": "欧米伽0",
+      "note": "omega / omega0"
+    },
+    "安卓L": {
+      "to": "按L",
+      "note": "键盘快捷键 ASR 误识别；用户确认修正"
+    },
+    "安卓s": {
+      "to": "按S",
+      "note": "键盘快捷键 ASR 误识别；用户确认修正"
+    },
+    "定业制": {
+      "to": "订阅制",
+      "note": "虚幻插件开发教程；用户确认修正"
+    },
+    "对男人理工": {
+      "to": "南洋理工",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "小写 alt": {
+      "to": "Alt",
+      "note": "官方权威大写；用户确认修正（修饰键 Alt）"
+    },
+    "小写 f8": {
+      "to": "F8",
+      "note": "官方权威大写；用户确认修正（快捷键 F8）"
+    },
+    "小写 fbx": {
+      "to": "FBX",
+      "note": "官方权威大写；用户确认修正（Autodesk FBX 文件格式）"
+    },
+    "小写 obj": {
+      "to": "OBJ",
+      "note": "官方权威大写；用户确认修正（Wavefront OBJ 文件格式）"
+    },
+    "就打个表": {
+      "to": "就打个比方",
+      "note": "用户确认修正"
+    },
+    "展门课": {
+      "to": "这门课",
+      "note": "用户确认修正"
+    },
+    "岸厂": {
+      "to": "校招",
+      "note": "校园招聘 ASR 误识别；用户确认修正"
+    },
+    "差GPT": {
+      "to": "ChatGPT",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "带了学生两个方法": {
+      "to": "带给学生两个方法",
+      "note": "精校对照"
+    },
+    "带功耗组": {
+      "to": "光滑组",
+      "note": "Smoothing Group；用户确认修正"
+    },
+    "度曾经": {
+      "to": "镀金",
+      "note": "用户确认修正"
+    },
+    "建厂盖学校": {
+      "to": "见长的学校",
+      "note": "用户确认修正"
+    },
+    "建我自己存在的": {
+      "to": "存在我自己",
+      "note": "用户确认修正"
+    },
+    "式口": {
+      "to": "视口",
+      "note": "viewport；用户确认修正"
+    },
+    "引式": {
+      "to": "隐式",
+      "note": "隐式积分法"
+    },
+    "弹簧光度": {
+      "to": "弹簧刚度",
+      "note": "spring stiffness"
+    },
+    "录率": {
+      "to": "录取率",
+      "note": "用户确认修正"
+    },
+    "影视": {
+      "to": "隐式",
+      "note": "隐式积分法"
+    },
+    "循环5（非 Maya 语境）": {
+      "to": "虚幻5",
+      "note": "单处\"循环5→虚幻5\"在材质语境中；用户确认修正"
+    },
+    "我们他每个": {
+      "to": "我们看每个",
+      "note": "AI 推断，用户确认"
+    },
+    "我们的这边": {
+      "to": "我们这边",
+      "note": "口语冗余；用户确认修正"
+    },
+    "打分器": {
+      "to": "达芬奇",
+      "note": "DaVinci Resolve；用户确认修正"
+    },
+    "把NormalAO": {
+      "to": "把 Normal 和 AO",
+      "note": "贴图通道列举；用户确认修正"
+    },
+    "投币院校": {
+      "to": "欧美院校",
+      "note": "用户确认修正"
+    },
+    "报学": {
+      "to": "暴雪",
+      "note": "用户确认修正"
+    },
+    "抱他这个伴": {
+      "to": "报他这个班",
+      "note": "用户确认修正"
+    },
+    "拆GPT": {
+      "to": "ChatGPT",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "拍屏": {
+      "to": "展平",
+      "note": "UV 展开操作；用户确认修正"
+    },
+    "拍平": {
+      "to": "展平",
+      "note": "UV 展开操作；用户确认修正"
+    },
+    "拓产": {
+      "to": "脱产",
+      "note": "用户确认修正"
+    },
+    "接点图": {
+      "to": "节点图",
+      "note": "材质节点图；用户确认修正"
+    },
+    "接盘没电了": {
+      "to": "键盘没电了",
+      "note": "keyboard battery dead"
+    },
+    "插线": {
+      "to": "插件",
+      "note": "发音相似；用户确认修正"
+    },
+    "散热面": {
+      "to": "三角面",
+      "note": "triangle face；用户确认修正"
+    },
+    "数白右键": {
+      "to": "鼠标右键",
+      "note": "鼠标操作；用户确认修正"
+    },
+    "文明应该是": {
+      "to": "闻名应该是",
+      "note": "用户确认修正"
+    },
+    "文理生成": {
+      "to": "纹理生成",
+      "note": "同音字混淆；用户确认修正"
+    },
+    "无趣多言": {
+      "to": "无需多言",
+      "note": "用户确认修正"
+    },
+    "是否多金": {
+      "to": "是否搞定",
+      "note": "虚幻插件开发教程；ASR 误识别；用户确认修正"
+    },
+    "月晚": {
+      "to": "明亮的夜晚",
+      "note": "崔恩荣韩国小说；联网校准确认"
+    },
+    "机战机学院": {
+      "to": "工程学院",
+      "note": "用户确认修正"
+    },
+    "村上村树": {
+      "to": "村上春树",
+      "note": "Haruki Murakami 日本作家；联网校准确认"
+    },
+    "检学运动": {
+      "to": "简谐运动",
+      "note": "simple harmonic motion"
+    },
+    "正式效章": {
+      "to": "正式上岗",
+      "note": "用户确认修正"
+    },
+    "步传": {
+      "to": "步长",
+      "note": "step size"
+    },
+    "比说": {
+      "to": "比如说",
+      "note": "用户确认修正"
+    },
+    "气质上": {
+      "to": "细节上",
+      "note": "用户确认修正"
+    },
+    "沙漫": {
+      "to": "山脉",
+      "note": "Gaea 地形教学；ASR 误识别；用户确认修正"
+    },
+    "法形贴图": {
+      "to": "法线贴图",
+      "note": "用户确认修正"
+    },
+    "法性": {
+      "to": "法线",
+      "note": "normal 方向；用户确认修正"
+    },
+    "点心面": {
+      "to": "点线面",
+      "note": "发音相似；用户确认修正"
+    },
+    "烘培": {
+      "to": "烘焙",
+      "note": "baking；用户确认修正"
+    },
+    "片面方程": {
+      "to": "偏微分方程",
+      "note": "partial differential equation"
+    },
+    "物气": {
+      "to": "雾气",
+      "note": "同音字混淆；用户确认修正"
+    },
+    "王欧行": {
+      "to": "王鸥行",
+      "note": "Ocean Vuong 越南裔美国作家；联网校准确认"
+    },
+    "玛雅": {
+      "to": "Maya",
+      "note": "大小写修正；用户确认修正"
+    },
+    "现役（游戏大厂）": {
+      "to": "心仪",
+      "note": "心仪的游戏大厂；用户确认修正"
+    },
+    "瓦那": {
+      "to": "华纳",
+      "note": "Warner Bros 发音相似；用户确认修正"
+    },
+    "生存出来": {
+      "to": "生成出来",
+      "note": "用户确认修正"
+    },
+    "由他": {
+      "to": "犹他",
+      "note": "用户确认修正（Utah/UTAH EAE）"
+    },
+    "电脑给导出": {
+      "to": "模型给导出",
+      "note": "模型导出语境；用户确认修正"
+    },
+    "白膜": {
+      "to": "白模",
+      "note": "白模 = whitebox / clay render；同音字混淆"
+    },
+    "的键数白右键": {
+      "to": "键 鼠标右键",
+      "note": "修饰键+鼠标右键操作；用户确认修正"
+    },
+    "祖尼系数": {
+      "to": "阻尼系数",
+      "note": "damping coefficient"
+    },
+    "祖尼系统": {
+      "to": "阻尼系统",
+      "note": "damping system"
+    },
+    "科学学": {
+      "to": "本科学",
+      "note": "用户确认修正"
+    },
+    "程技术美术": {
+      "to": "技术美术",
+      "note": "用户确认修正"
+    },
+    "空 VUI": {
+      "to": "ComfyUI",
+      "note": "发音相似；用户确认修正"
+    },
+    "穿束": {
+      "to": "参数",
+      "note": "发音相似；用户确认修正"
+    },
+    "简讯": {
+      "to": "简历",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "算完那个": {
+      "to": "上完那一课",
+      "note": "精校对照"
+    },
+    "聊天光": {
+      "to": "聊天框",
+      "note": "用户确认修正"
+    },
+    "育三家": {
+      "to": "御三家",
+      "note": "用户确认修正"
+    },
+    "胡和定律": {
+      "to": "胡克定律",
+      "note": "Hooke's Law"
+    },
+    "腾效": {
+      "to": "藤校",
+      "note": "用户确认修正"
+    },
+    "蓝推街": {
+      "to": "蓝图",
+      "note": "Blueprint 发音相似；用户确认修正"
+    },
+    "虎克定律": {
+      "to": "胡克定律",
+      "note": "Hooke's Law"
+    },
+    "虚妄": {
+      "to": "虚幻",
+      "note": "Unreal 引擎中文名；用户确认修正"
+    },
+    "虚幻五字带": {
+      "to": "虚幻5自带",
+      "note": "UE5 内置；用户确认修正"
+    },
+    "虚幻无引擎": {
+      "to": "虚幻5引擎",
+      "note": "UE5 发音误识别；用户确认修正"
+    },
+    "虚幻无影前": {
+      "to": "虚幻5引擎",
+      "note": "UE5 Unreal Engine 5；用户确认修正"
+    },
+    "虚幻物查解": {
+      "to": "虚幻 5 插件",
+      "note": "虚幻插件开发教程；用户确认修正"
+    },
+    "蚂蚁2026": {
+      "to": "Maya 2026",
+      "note": "3D 软件；用户确认修正"
+    },
+    "规档": {
+      "to": "归档",
+      "note": "用户确认修正"
+    },
+    "角约数": {
+      "to": "角约束",
+      "note": "角度约束"
+    },
+    "解面": {
+      "to": "减面",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "讹厂": {
+      "to": "鹅厂",
+      "note": "用户确认修正"
+    },
+    "试口": {
+      "to": "视口",
+      "note": "viewport；用户确认修正"
+    },
+    "说人语语不如说人语语": {
+      "to": "说人话",
+      "note": "用户确认修正"
+    },
+    "调成雷": {
+      "to": "调为0",
+      "note": "数值归零，发音相似；用户确认修正"
+    },
+    "谬不": {
+      "to": "模糊",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "贴书材质": {
+      "to": "贴图材质",
+      "note": "用户确认修正"
+    },
+    "起初": {
+      "to": "挤出",
+      "note": "extrude 操作；用户确认修正"
+    },
+    "足射": {
+      "to": "折射",
+      "note": "refraction；用户确认修正"
+    },
+    "跑费": {
+      "to": "跑废",
+      "note": "AI 跑废（运行损坏的版本）；用户确认修正"
+    },
+    "运从围一下": {
+      "to": "另存为一下",
+      "note": "Hyper3D Rodin 工作流操作；用户确认修正"
+    },
+    "这三骨": {
+      "to": "这三节骨",
+      "note": "胳膊骨骼段漏字；用户确认修正"
+    },
+    "通解是ce乘x1t加上cr乘x2t": {
+      "to": "通解是c1乘x1t加上c2乘x2t",
+      "note": "通解系数修正"
+    },
+    "遇三家": {
+      "to": "御三家",
+      "note": "用户确认修正"
+    },
+    "金安亮": {
+      "to": "金安岚",
+      "note": "语境一致性修正（与前文金安岚统一）"
+    },
+    "金格": {
+      "to": "晶格",
+      "note": "Lattice 变形器；用户确认修正"
+    },
+    "钢体": {
+      "to": "刚体",
+      "note": "刚体物理标准术语"
+    },
+    "钢箔": {
+      "to": "高模",
+      "note": "高面数模型；用户确认修正"
+    },
+    "防射霜": {
+      "to": "防晒霜",
+      "note": "UV 类比用语；用户确认修正"
+    },
+    "阻尼吸水": {
+      "to": "阻尼系数",
+      "note": "damping coefficient"
+    },
+    "阻次": {
+      "to": "层次",
+      "note": "发音相似；用户确认修正"
+    },
+    "霍格沃兹之一": {
+      "to": "霍格沃兹之遗",
+      "note": "Hogwarts Legacy 发音不完整；用户确认修正"
+    },
+    "非本周": {
+      "to": "非本州",
+      "note": "用户确认修正"
+    },
+    "面书": {
+      "to": "面数",
+      "note": "ASR 误识别；用户确认修正"
+    },
+    "面素": {
+      "to": "面数",
+      "note": "发音不完整；用户确认修正"
+    },
+    "风光震动": {
+      "to": "疯狂振荡",
+      "note": "剧烈振荡"
+    },
+    "马尔": {
+      "to": "Maya",
+      "note": "用户确认修正"
+    },
+    "马海": {
+      "to": "Maya",
+      "note": "发音相似；用户确认修正"
+    },
+    "马眼": {
+      "to": "Maya",
+      "note": "发音相似；用户确认修正"
+    },
+    "麦克思学员": {
+      "to": "麦克斯学员",
+      "note": "用户确认修正"
+    },
+    "鼠牙右键": {
+      "to": "鼠标右键",
+      "note": "鼠标操作；用户确认修正"
+    }
+  },
+  "glosses": {},
+  "casing": {},
+  "rejected": []
+}

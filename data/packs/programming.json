@@ -1,0 +1,205 @@
+{
+  "schema": "srte-pack/v1",
+  "id": "programming",
+  "name": "编程（Python / 编程工具）",
+  "keywords": [
+    "python",
+    "import",
+    "def",
+    "class",
+    "pyside",
+    "pyside6",
+    "pyqt",
+    "numpy",
+    "pandas",
+    "dataclass",
+    "lambda",
+    "asyncio",
+    "type hint",
+    "typing",
+    "decorator",
+    "context manager",
+    "comprehension",
+    "generator",
+    "virtualenv",
+    "venv",
+    "pip",
+    "pytest",
+    "unittest",
+    "inheritance",
+    "polymorphism",
+    "list comprehension",
+    "return",
+    "yield",
+    "pycharm",
+    "jupyter",
+    "anaconda",
+    "变量",
+    "函数",
+    "推导式",
+    "虚拟环境",
+    "异步",
+    "装饰器"
+  ],
+  "search_context": "Python programming language",
+  "corrections": {
+    "anna conda": {
+      "to": "Anaconda",
+      "note": "Python 发行版"
+    },
+    "async io": {
+      "to": "asyncio",
+      "note": "异步 I/O 库"
+    },
+    "contextmanager": {
+      "to": "Context Manager",
+      "note": "上下文管理器"
+    },
+    "data class": {
+      "to": "dataclass",
+      "note": "数据类"
+    },
+    "grid layout": {
+      "to": "QGridLayout",
+      "note": "网格布局"
+    },
+    "h box layout": {
+      "to": "QHBoxLayout",
+      "note": "水平布局"
+    },
+    "jupiter": {
+      "to": "Jupyter",
+      "note": "交互式笔记本"
+    },
+    "jupiter notebook": {
+      "to": "Jupyter",
+      "note": "交互式笔记本"
+    },
+    "list comp": {
+      "to": "List Comprehension",
+      "note": "列表推导式"
+    },
+    "p ip": {
+      "to": "pip",
+      "note": "Python 包管理器"
+    },
+    "p test": {
+      "to": "pytest",
+      "note": "Python 测试框架"
+    },
+    "path on": {
+      "to": "Python",
+      "note": "发音相似"
+    },
+    "pie pi": {
+      "to": "pip",
+      "note": "Python 包管理器"
+    },
+    "pie test": {
+      "to": "pytest",
+      "note": "Python 测试框架"
+    },
+    "pie thon": {
+      "to": "Python",
+      "note": "发音相似"
+    },
+    "piethon": {
+      "to": "Python",
+      "note": "发音不完整"
+    },
+    "py charm": {
+      "to": "PyCharm",
+      "note": "Python IDE"
+    },
+    "py qt": {
+      "to": "PyQt",
+      "note": "Qt 绑定"
+    },
+    "py side": {
+      "to": "PySide",
+      "note": "Qt for Python"
+    },
+    "py side 6": {
+      "to": "PySide6",
+      "note": "Qt 6 for Python"
+    },
+    "pychram": {
+      "to": "PyCharm",
+      "note": "Python IDE"
+    },
+    "typehint": {
+      "to": "Type Hint",
+      "note": "类型注解"
+    },
+    "v box layout": {
+      "to": "QVBoxLayout",
+      "note": "垂直布局"
+    },
+    "venv": {
+      "to": "Virtual Environment",
+      "note": "虚拟环境"
+    },
+    "virtual env": {
+      "to": "Virtual Environment",
+      "note": "虚拟环境"
+    }
+  },
+  "casing": {
+    "github": "GitHub",
+    "xcode": "Xcode"
+  },
+  "known_correct": [],
+  "contextual": {},
+  "glosses": {
+    "Anaconda": "Python 发行版",
+    "Arnold": "渲染器",
+    "Blender": "三维建模软件",
+    "Blueprint": "蓝图可视化脚本",
+    "Chaos Physics": "物理破坏系统",
+    "Claude": "AI 助手",
+    "ComfyUI": "节点式 AI 生成工具",
+    "Context Manager": "上下文管理器",
+    "Cycles": "路径追踪渲染器",
+    "Decorator": "装饰器模式",
+    "Eevee": "实时渲染引擎",
+    "Generator": "生成器函数",
+    "Geometry Nodes": "几何节点",
+    "Grease Pencil": "蜡笔 2D/3D 动画工具",
+    "Houdini": "特效与程序化建模软件",
+    "Hypergraph": "超级图表",
+    "Hypershade": "材质编辑器",
+    "Jupyter": "交互式笔记本",
+    "Keyframe": "关键帧",
+    "List Comprehension": "列表推导式",
+    "Lumen": "动态全局光照与反射系统",
+    "Maya": "三维动画软件",
+    "Metahuman": "高保真数字人",
+    "Nanite": "虚拟化微多边形几何系统",
+    "Niagara": "视觉特效粒子系统",
+    "Nuke": "合成软件",
+    "Photoshop": "图像处理软件",
+    "Playblast": "播放预览",
+    "PureRef": "参考图管理工具",
+    "PyQt": "Qt 绑定",
+    "Python": "编程语言",
+    "QGridLayout": "网格布局",
+    "QHBoxLayout": "水平布局",
+    "QVBoxLayout": "垂直布局",
+    "Substance 3D": "材质贴图软件",
+    "Substance 3D Designer": "节点材质设计软件",
+    "Substance 3D Painter": "材质绘制软件",
+    "Substance 3D Sampler": "材质采集软件",
+    "Substance 3D Stager": "场景布景软件",
+    "TapNow": "AI 生图工具",
+    "Type Hint": "类型注解",
+    "Unreal Engine": "虚幻引擎",
+    "Virtual Environment": "虚拟环境",
+    "ZBrush": "数字雕刻软件",
+    "asyncio": "异步 I/O 库",
+    "dataclass": "数据类",
+    "pip": "Python 包管理器",
+    "polyCube": "多边形立方体",
+    "pytest": "Python 测试框架",
+    "unittest": "Python 内置测试框架"
+  }
+}

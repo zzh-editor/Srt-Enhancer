@@ -1,0 +1,668 @@
+{
+  "schema": "srte-pack/v1",
+  "id": "dcc-3d",
+  "name": "三维制作（Maya / Blender / Houdini / ZBrush / Rigging）",
+  "keywords": [
+    "maya",
+    "hypershade",
+    "polycube",
+    "polymesh",
+    "polygon",
+    "nurbs",
+    "rigging",
+    "joint",
+    "blend shape",
+    "挤出",
+    "平滑",
+    "展平",
+    "法线",
+    "减面",
+    "三角面",
+    "光滑组",
+    "晶格",
+    "视口",
+    "高模",
+    "低模",
+    "拓扑",
+    "uv",
+    "arnold",
+    "mtoa",
+    "bifrost",
+    "outliner",
+    "retopology",
+    "retopo",
+    "deform",
+    "deformer",
+    "skin weight",
+    "constraint",
+    "lookdevx",
+    "pymel",
+    "usd",
+    "openpbr",
+    "golaem",
+    "motionmaker",
+    "camera sequencer",
+    "channel box",
+    "animation curve",
+    "graph editor",
+    "paint weights",
+    "keyframe",
+    "playback",
+    "batch render",
+    "蒙皮",
+    "约束",
+    "变形器",
+    "渲染设置",
+    "材质编辑器",
+    "blender",
+    "eevee",
+    "cycles",
+    "subdivision surface",
+    "modifier",
+    "shader editor",
+    "geometry nodes",
+    "grease pencil",
+    "uv editing",
+    "sculpt mode",
+    "node group",
+    "compositor",
+    "armature",
+    "texture paint",
+    "solidify",
+    "boolean",
+    "bevel",
+    "mirror",
+    "particle system",
+    "cloth simulation",
+    "rigify",
+    "addon",
+    "修改器",
+    "几何节点",
+    "细分曲面",
+    "雕刻模式",
+    "着色器",
+    "粒子系统",
+    "骨骼绑定",
+    "UV编辑",
+    "节点编辑器",
+    "houdini",
+    "sidefx",
+    "vex",
+    "attribute wrangle",
+    "sop",
+    "vop",
+    "dop",
+    "cop",
+    "pyro",
+    "flip",
+    "rbd",
+    "vellum",
+    "hda",
+    "digital asset",
+    "volumes",
+    "point cloud",
+    "vdb",
+    "pop net",
+    "solver",
+    "for each",
+    "topology",
+    "体积",
+    "粒子",
+    "解算器",
+    "属性",
+    "数字资产",
+    "爆炸",
+    "zbrush",
+    "dynamesh",
+    "zremesher",
+    "subtool",
+    "polygroup",
+    "fibermesh",
+    "zsphere",
+    "goz",
+    "clay buildup",
+    "standard brush",
+    "mask",
+    "poly paint",
+    "spotlight",
+    "gizmo 3d",
+    "hd geometry",
+    "zmodeler",
+    "insert mesh",
+    "live boolean",
+    "bpr render",
+    "alphas",
+    "动态网格",
+    "子工具",
+    "多边形组",
+    "遮罩",
+    "雕刻"
+  ],
+  "search_context": "Maya 3D modeling animation software Autodesk",
+  "corrections": {
+    "ArcData": {
+      "to": "MArgData",
+      "note": "Maya API中解析命令参数的类"
+    },
+    "Z brush": {
+      "to": "ZBrush",
+      "note": "空格/发音修正"
+    },
+    "aarnold": {
+      "to": "Arnold",
+      "note": "渲染器名称"
+    },
+    "ai standard": {
+      "to": "aiStandard",
+      "note": "Arnold 标准材质"
+    },
+    "an sensor swap": {
+      "to": "ancestor swap",
+      "note": "ancestor 被误识别为 an sensor"
+    },
+    "ascend swap": {
+      "to": "ancestor swap",
+      "note": "祖先交换，将缺失骨骼的权重分配给其父级骨骼"
+    },
+    "bev": {
+      "to": "Bevel",
+      "note": "倒角修改器"
+    },
+    "beval": {
+      "to": "Bevel",
+      "note": "倒角修改器"
+    },
+    "blend her": {
+      "to": "Blender",
+      "note": "发音相似，大小写修正"
+    },
+    "boole an": {
+      "to": "Boolean",
+      "note": "布尔运算修改器"
+    },
+    "bpr render": {
+      "to": "BPR",
+      "note": "最佳预览渲染（Best Preview Render）"
+    },
+    "by frost": {
+      "to": "Bifrost",
+      "note": "视觉编程/BFX 环境"
+    },
+    "c o p": {
+      "to": "COP",
+      "note": "Compositing Operator，合成节点"
+    },
+    "clay build": {
+      "to": "Clay Buildup",
+      "note": "粘土堆积笔刷"
+    },
+    "commandSyntax": {
+      "to": "MSyntax",
+      "note": "Maya API定义命令语法的类"
+    },
+    "compositer": {
+      "to": "Compositor",
+      "note": "合成器节点编辑器"
+    },
+    "cycles render": {
+      "to": "Cycles",
+      "note": "基于物理的路径追踪渲染器"
+    },
+    "d o p": {
+      "to": "DOP",
+      "note": "Dynamics Operator，动力学节点"
+    },
+    "drawn based": {
+      "to": "joint-based",
+      "note": "基于关节的（肌肉绑定技术）"
+    },
+    "dynamic mesh": {
+      "to": "DynaMesh",
+      "note": "动态网格，实时重构拓扑"
+    },
+    "e v": {
+      "to": "Eevee",
+      "note": "实时渲染引擎"
+    },
+    "e vee": {
+      "to": "Eevee",
+      "note": "实时渲染引擎"
+    },
+    "fiber mesh": {
+      "to": "FiberMesh",
+      "note": "纤维网格系统（头发/毛发）"
+    },
+    "flup": {
+      "to": "FLIP",
+      "note": "流体仿真（Liquid Simulation）"
+    },
+    "geo nodes": {
+      "to": "Geometry Nodes",
+      "note": "几何节点系统"
+    },
+    "gizmo": {
+      "to": "Gizmo 3D",
+      "note": "变形操作器（移动/旋转/缩放）"
+    },
+    "go z": {
+      "to": "GoZ",
+      "note": "ZBrush ↔ 其他软件桥接传输"
+    },
+    "goo nodes": {
+      "to": "Geometry Nodes",
+      "note": "发音相似"
+    },
+    "gyzmo": {
+      "to": "Gizmo 3D",
+      "note": "变形操作器（移动/旋转/缩放）"
+    },
+    "h d geo": {
+      "to": "HD Geometry",
+      "note": "高分辨率细分几何体"
+    },
+    "helper jointts": {
+      "to": "helper joints",
+      "note": "helper joints 的拼写错误"
+    },
+    "hyper graph": {
+      "to": "Hypergraph",
+      "note": "超级图表"
+    },
+    "hyper shade": {
+      "to": "Hypershade",
+      "note": "材质编辑器"
+    },
+    "hyperjoins": {
+      "to": "helper joints",
+      "note": "辅助骨骼/辅助关节，用于改善变形效果"
+    },
+    "ik rp solver": {
+      "to": "ikRPsolver",
+      "note": "IK 旋转平面求解器"
+    },
+    "ik sc solver": {
+      "to": "ikSCSolver",
+      "note": "IK 单链求解器"
+    },
+    "join1": {
+      "to": "joint1",
+      "note": "joint1 的拼写错误（少了 int）"
+    },
+    "join2": {
+      "to": "joint2",
+      "note": "joint2 的拼写错误（少了 int）"
+    },
+    "join3": {
+      "to": "joint3",
+      "note": "joint3 的拼写错误（少了 int）"
+    },
+    "jointt": {
+      "to": "joint",
+      "note": "joint 的拼写错误（多了一个 t）"
+    },
+    "jointt1": {
+      "to": "joint1",
+      "note": "joint1 的拼写错误"
+    },
+    "jointt2": {
+      "to": "joint2",
+      "note": "joint2 的拼写错误"
+    },
+    "jointt3": {
+      "to": "joint3",
+      "note": "joint3 的拼写错误"
+    },
+    "jointt4": {
+      "to": "joint4",
+      "note": "joint4 的拼写错误"
+    },
+    "key frame": {
+      "to": "Keyframe",
+      "note": "关键帧"
+    },
+    "look dev": {
+      "to": "LookdevX",
+      "note": "外观开发工具"
+    },
+    "lookdev": {
+      "to": "LookdevX",
+      "note": "外观开发工具"
+    },
+    "m to a": {
+      "to": "MtoA",
+      "note": "Maya to Arnold 桥接"
+    },
+    "mcnewjointt": {
+      "to": "mcn.newjoint",
+      "note": "代码符号丢失，应为 mcn.newjoint"
+    },
+    "miror": {
+      "to": "Mirror",
+      "note": "镜像修改器"
+    },
+    "modifi er": {
+      "to": "Modifier",
+      "note": "修改器系统"
+    },
+    "motion maker": {
+      "to": "MotionMaker",
+      "note": "Maya 2026 AI 动画工具"
+    },
+    "pi mel": {
+      "to": "PyMEL",
+      "note": "Python 在 Maya 中的库"
+    },
+    "pie ro": {
+      "to": "Pyro",
+      "note": "火焰/烟雾仿真（发音相似）"
+    },
+    "play blast": {
+      "to": "Playblast",
+      "note": "播放预览"
+    },
+    "poly cone": {
+      "to": "polyCone",
+      "note": "多边形圆锥体"
+    },
+    "poly cube": {
+      "to": "polyCube",
+      "note": "多边形立方体"
+    },
+    "poly cylinder": {
+      "to": "polyCylinder",
+      "note": "多边形圆柱体"
+    },
+    "poly group": {
+      "to": "Polygroup",
+      "note": "多边形组，类似光滑组的集合"
+    },
+    "poly paint": {
+      "to": "PolyPaint",
+      "note": "多边形顶点着色"
+    },
+    "poly plane": {
+      "to": "polyPlane",
+      "note": "多边形平面"
+    },
+    "poly sphere": {
+      "to": "polySphere",
+      "note": "多边形球体"
+    },
+    "poly torus": {
+      "to": "polyTorus",
+      "note": "多边形圆环"
+    },
+    "r b d": {
+      "to": "RBD",
+      "note": "刚体动力学（Rigid Body Dynamics）"
+    },
+    "re-mesher": {
+      "to": "ZRemesher",
+      "note": "自动拓扑重构工具"
+    },
+    "retopo": {
+      "to": "Retopology",
+      "note": "拓扑重算"
+    },
+    "rigi fy": {
+      "to": "Rigify",
+      "note": "自动角色绑定插件"
+    },
+    "s o p": {
+      "to": "SOP",
+      "note": "Surface Operator，几何体操作节点"
+    },
+    "sensor swap": {
+      "to": "ancestor swap",
+      "note": "ancestor 被误识别为 sensor"
+    },
+    "side effects": {
+      "to": "SideFX",
+      "note": "发音相似（SideFX 是 Houdini 开发商）"
+    },
+    "side fx": {
+      "to": "SideFX",
+      "note": "发音相似（SideFX 是 Houdini 开发商）"
+    },
+    "skin width": {
+      "to": "skin weights",
+      "note": "蒙皮权重，完整写法"
+    },
+    "solify": {
+      "to": "Solidify",
+      "note": "实体化修改器"
+    },
+    "sub divis": {
+      "to": "Subdivision Surface",
+      "note": "细分曲面修改器"
+    },
+    "sub division": {
+      "to": "Subdivision Surface",
+      "note": "细分曲面修改器"
+    },
+    "sub tool": {
+      "to": "Subtool",
+      "note": "子工具，ZBrush 中的独立模型层"
+    },
+    "tex paint": {
+      "to": "Texture Paint",
+      "note": "纹理绘制模式"
+    },
+    "u v": {
+      "to": "UV Editing",
+      "note": "UV 编辑工作区"
+    },
+    "uncensored swap": {
+      "to": "ancestor swap",
+      "note": "ancestor 被误识别为 uncensored"
+    },
+    "v d b": {
+      "to": "VDB",
+      "note": "OpenVDB 体积数据格式"
+    },
+    "v o p": {
+      "to": "VOP",
+      "note": "VEX Operator，着色器节点"
+    },
+    "vecks": {
+      "to": "VEX",
+      "note": "Houdini 内置脚本语言（发音相似）"
+    },
+    "velum": {
+      "to": "Vellum",
+      "note": "布料/柔体/毛发仿真"
+    },
+    "vx": {
+      "to": "VEX",
+      "note": "Houdini 内置脚本语言（发音相似）"
+    },
+    "work beach": {
+      "to": "Workbench",
+      "note": "视口显示引擎"
+    },
+    "z b": {
+      "to": "ZBrush",
+      "note": "缩写"
+    },
+    "z brush": {
+      "to": "ZBrush",
+      "note": "空格/发音修正"
+    },
+    "z modeler": {
+      "to": "ZModeler",
+      "note": "多边形直接建模系统"
+    },
+    "z remesher": {
+      "to": "ZRemesher",
+      "note": "自动拓扑重构工具"
+    },
+    "z sphere": {
+      "to": "ZSphere",
+      "note": "Z 球，自适应骨架系统"
+    },
+    "zb": {
+      "to": "ZBrush",
+      "note": "缩写"
+    },
+    "zee brush": {
+      "to": "ZBrush",
+      "note": "空格/发音修正"
+    },
+    "修改气": {
+      "to": "修改器",
+      "note": "Modifier"
+    },
+    "拓朴": {
+      "to": "拓扑",
+      "note": "Topology，常见错字"
+    },
+    "拓补": {
+      "to": "拓扑",
+      "note": "Topology，常见错字"
+    },
+    "遮照": {
+      "to": "遮罩",
+      "note": "Mask，保护区域的覆盖层"
+    },
+    "遮造": {
+      "to": "遮罩",
+      "note": "Mask，保护区域的覆盖层"
+    },
+    "骨骼绑": {
+      "to": "骨骼绑定",
+      "note": "Rigging / Armature"
+    }
+  },
+  "casing": {
+    "blender": "Blender",
+    "fusion": "Fusion",
+    "gaea": "Gaea",
+    "houdini": "Houdini",
+    "hypergraph": "Hypergraph",
+    "hypershade": "Hypershade",
+    "keyframe": "Keyframe",
+    "marmoset": "Marmoset",
+    "maya": "Maya",
+    "nuke": "Nuke",
+    "playblast": "Playblast",
+    "pureref": "PureRef",
+    "speedtree": "SpeedTree",
+    "toolbag": "Toolbag",
+    "world machine": "World Machine",
+    "zbrush": "ZBrush"
+  },
+  "known_correct": [],
+  "contextual": {
+    "width": [
+      {
+        "to": "weights",
+        "note": "该替换过杀（width/size 普通宽度语义经常中招）；由 AI 层按上下文替换，不进全局自动表"
+      }
+    ]
+  },
+  "glosses": {
+    "Alpha": "笔刷灰度图/纹理贴图",
+    "Armature": "骨架绑定系统",
+    "Arnold": "渲染器",
+    "Bevel": "倒角修改器",
+    "Bifrost": "视觉编程/BFX 环境",
+    "Blender": "三维建模软件",
+    "Blueprint": "蓝图可视化脚本",
+    "Boolean": "布尔运算修改器",
+    "Chaos Physics": "物理破坏系统",
+    "Claude": "AI 助手",
+    "Clay Buildup": "粘土堆积笔刷",
+    "ComfyUI": "节点式 AI 生成工具",
+    "Compositor": "合成器节点编辑器",
+    "Constraint": "约束系统",
+    "Cycles": "路径追踪渲染器",
+    "Deformer": "变形器系统总称",
+    "Digital Asset": "可复用的 Houdini 节点封装",
+    "DynaMesh": "动态网格",
+    "Eevee": "实时渲染引擎",
+    "FiberMesh": "纤维网格系统（头发/毛发）",
+    "For Each": "循环节点",
+    "Geometry Nodes": "几何节点",
+    "Gizmo 3D": "变形操作器（移动/旋转/缩放）",
+    "GoZ": "ZBrush ↔ 其他软件桥接传输",
+    "Grease Pencil": "蜡笔 2D/3D 动画工具",
+    "HD Geometry": "高分辨率细分几何体",
+    "HDA": "可复用的 Houdini 节点封装",
+    "Houdini": "特效与程序化建模软件",
+    "Hypergraph": "超级图表",
+    "Hypershade": "材质编辑器",
+    "Insert Mesh": "插入网格笔刷",
+    "Keyframe": "关键帧",
+    "Live Boolean": "实时布尔运算",
+    "LookdevX": "外观开发工具",
+    "Lumen": "动态全局光照与反射系统",
+    "MArgData": "Maya API中解析命令参数的类",
+    "MSyntax": "Maya API定义命令语法的类",
+    "Mask": "遮罩",
+    "Maya": "三维动画软件",
+    "Metahuman": "高保真数字人",
+    "Mirror": "镜像修改器",
+    "Modifier": "修改器系统",
+    "MotionMaker": "Maya 2026 AI 动画工具",
+    "MtoA": "Maya to Arnold 桥接",
+    "Nanite": "虚拟化微多边形几何系统",
+    "Niagara": "视觉特效粒子系统",
+    "Node Group": "节点组",
+    "Nuke": "合成软件",
+    "Outliner": "大纲视图面板",
+    "Photoshop": "图像处理软件",
+    "Playblast": "播放预览",
+    "Point Cloud": "点云数据",
+    "PolyPaint": "多边形顶点着色",
+    "Polygroup": "多边形组",
+    "PureRef": "参考图管理工具",
+    "PyMEL": "Python 在 Maya 中的库",
+    "Python": "编程语言",
+    "Retopology": "拓扑重算",
+    "Rigify": "自动角色绑定插件",
+    "Sculpt Mode": "雕刻模式",
+    "Shader Editor": "着色器节点编辑器",
+    "Skin Weight": "蒙皮权重",
+    "Solidify": "实体化修改器",
+    "Solver": "解算器节点（循环递进计算）",
+    "Spotlight": "聚光灯投影贴图工具",
+    "Standard Brush": "标准笔刷（ZBrush 基础笔刷）",
+    "Subdivision Surface": "细分曲面修改器",
+    "Substance 3D": "材质贴图软件",
+    "Substance 3D Designer": "节点材质设计软件",
+    "Substance 3D Painter": "材质绘制软件",
+    "Substance 3D Sampler": "材质采集软件",
+    "Substance 3D Stager": "场景布景软件",
+    "Subtool": "子工具",
+    "TapNow": "AI 生图工具",
+    "Texture Paint": "纹理绘制模式",
+    "UV Editing": "UV 编辑工作区",
+    "Unreal Engine": "虚幻引擎",
+    "VDB": "OpenVDB 体积数据格式",
+    "Vellum": "布料/柔体/毛发仿真",
+    "Volume": "体积（VDB 格式）",
+    "Weights": "蒙皮权重",
+    "Workbench": "视口显示引擎",
+    "ZBrush": "数字雕刻软件",
+    "ZModeler": "多边形直接建模系统",
+    "ZRemesher": "自动拓扑重构工具",
+    "ZSphere": "Z 球",
+    "aiStandard": "Arnold 标准材质",
+    "ancestor swap": "祖先交换",
+    "helper joints": "辅助骨骼/辅助关节",
+    "ikRPsolver": "IK 旋转平面求解器",
+    "ikSCSolver": "IK 单链求解器",
+    "influence": "影响（骨骼对顶点的影响范围）",
+    "joint": "骨骼/关节",
+    "joint-based": "基于关节的（肌肉绑定技术）",
+    "mcn.newjoint": "代码符号丢失",
+    "new一个scene": "Maya脚本操作：新建场景",
+    "polyCone": "多边形圆锥体",
+    "polyCube": "多边形立方体",
+    "polyCylinder": "多边形圆柱体",
+    "polyPlane": "多边形平面",
+    "polySphere": "多边形球体",
+    "polyTorus": "多边形圆环",
+    "skin weights": "蒙皮权重"
+  }
+}

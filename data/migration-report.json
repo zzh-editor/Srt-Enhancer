@@ -1,0 +1,913 @@
+{
+  "schema": "srte-migration-report/v1",
+  "source": "Srt-Enhancer 1.0.1 correction-table.md/domains.yaml/title_marker.py/apply_spacing.py",
+  "packs": {
+    "general": {
+      "corrections": 0,
+      "casing": 97,
+      "contextual": 0,
+      "known_correct": 0,
+      "glosses": 33,
+      "keywords": 0,
+      "conflicts": []
+    },
+    "dcc-3d": {
+      "corrections": 98,
+      "casing": 16,
+      "contextual": 1,
+      "known_correct": 0,
+      "glosses": 103,
+      "keywords": 134,
+      "conflicts": []
+    },
+    "realtime-game": {
+      "corrections": 32,
+      "casing": 19,
+      "contextual": 0,
+      "known_correct": 7,
+      "glosses": 60,
+      "keywords": 66,
+      "conflicts": []
+    },
+    "texturing": {
+      "corrections": 24,
+      "casing": 7,
+      "contextual": 0,
+      "known_correct": 0,
+      "glosses": 65,
+      "keywords": 65,
+      "conflicts": []
+    },
+    "ai-generation": {
+      "corrections": 31,
+      "casing": 10,
+      "contextual": 4,
+      "known_correct": 0,
+      "glosses": 51,
+      "keywords": 34,
+      "conflicts": []
+    },
+    "programming": {
+      "corrections": 25,
+      "casing": 2,
+      "contextual": 0,
+      "known_correct": 0,
+      "glosses": 50,
+      "keywords": 37,
+      "conflicts": []
+    }
+  },
+  "historical_user_rows": 302,
+  "historical_sample_terms": 344,
+  "total_corrections": 210,
+  "total_glosses": 362,
+  "total_casing": 151,
+  "dropped_cjk_to_latin": [
+    {
+      "pack": "dcc-3d",
+      "asr": "new一个thing",
+      "to": "new一个scene",
+      "note": "Maya脚本操作：新建场景"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "转面",
+      "to": "Turnaround",
+      "note": "角色转面设计"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "剪影",
+      "to": "Silhouette",
+      "note": "人物轮廓设计"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "减影",
+      "to": "Silhouette",
+      "note": "人物轮廓设计"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "技术美术",
+      "to": "Technical Artist",
+      "note": "技术美术师岗位"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "概念设计",
+      "to": "Concept Design",
+      "note": "概念设计阶段"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "麦克斯",
+      "to": "MAXs",
+      "note": "课程配套插件名称"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "麦壳思",
+      "to": "MAXs",
+      "note": "课程配套插件名称"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "偏激的格式",
+      "to": "PNG 格式",
+      "note": "发音相似"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "空 VUI",
+      "to": "ComfyUI",
+      "note": "发音相似，已知多种变体"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "大模型",
+      "to": "Large Model",
+      "note": "AI 大语言模型"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "嵌布",
+      "to": "embedding",
+      "note": "嵌入，AI 特征表示"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "蜡笔",
+      "to": "Grease Pencil",
+      "note": "2D 动画工具"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "拉笔",
+      "to": "Grease Pencil",
+      "note": "2D 动画工具"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "虚幻",
+      "to": "Unreal Engine",
+      "note": "虚幻引擎"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "蓝图",
+      "to": "Blueprint",
+      "note": "中文术语"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "蓝图系统",
+      "to": "Blueprint",
+      "note": "中文术语"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "虚幻物",
+      "to": "UE5",
+      "note": "发音相似"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "关卡蓝图",
+      "to": "Level Blueprint",
+      "note": "关卡脚本系统"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "关卡",
+      "to": "Level Blueprint",
+      "note": "关卡脚本系统"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "动画蓝图",
+      "to": "Animation Blueprint",
+      "note": "动画状态机"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "动画蓝",
+      "to": "Animation Blueprint",
+      "note": "动画状态机"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "材质蓝图",
+      "to": "Material Blueprint",
+      "note": "材质编辑器"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "材质",
+      "to": "Material Blueprint",
+      "note": "材质编辑器"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "行为树",
+      "to": "Behavior Tree",
+      "note": "AI 行为决策系统"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "行为数",
+      "to": "Behavior Tree",
+      "note": "AI 行为决策系统"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "世界分区",
+      "to": "World Partition",
+      "note": "大型世界加载方案"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "世界分割",
+      "to": "World Partition",
+      "note": "大型世界加载方案"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "序列器",
+      "to": "Sequencer",
+      "note": "过场动画编辑器"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "序列气",
+      "to": "Sequencer",
+      "note": "过场动画编辑器"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "混沌物理",
+      "to": "Chaos Physics",
+      "note": "物理破坏与模拟"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "混乱物理",
+      "to": "Chaos Physics",
+      "note": "物理破坏与模拟"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "数字资产",
+      "to": "HDA",
+      "note": "可复用的 Houdini 节点封装"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "数码资产",
+      "to": "Digital Asset",
+      "note": "可复用的 Houdini 节点封装"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "解算器",
+      "to": "Solver",
+      "note": "发音相似，物理求解引擎"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "计算器",
+      "to": "Solver",
+      "note": "发音相似，物理求解引擎"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "属性",
+      "to": "Attribute",
+      "note": "同音字，几何体数据"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "属型",
+      "to": "Attribute",
+      "note": "同音字，几何体数据"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "属心",
+      "to": "Attribute",
+      "note": "同音字，几何体数据"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "粒子",
+      "to": "Particle",
+      "note": "同音字区别"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "力子",
+      "to": "Particle",
+      "note": "同音字区别"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "体积",
+      "to": "Volume",
+      "note": "3D 体素数据"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "体极",
+      "to": "Volume",
+      "note": "3D 体素数据"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "动态网格",
+      "to": "DynaMesh",
+      "note": "发音相似"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "动感网格",
+      "to": "DynaMesh",
+      "note": "发音相似"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "子工具",
+      "to": "Subtool",
+      "note": "模型层级管理"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "子工具栏",
+      "to": "Subtool",
+      "note": "模型层级管理"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "多边形组",
+      "to": "Polygroup",
+      "note": "多边形分组"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "多边组",
+      "to": "Polygroup",
+      "note": "多边形分组"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "纤维",
+      "to": "FiberMesh",
+      "note": "发丝/纤维生成"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "纤维网格",
+      "to": "FiberMesh",
+      "note": "发丝/纤维生成"
+    },
+    {
+      "pack": "texturing",
+      "asr": "曲线",
+      "to": "Curves",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "区线",
+      "to": "Curves",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "色相",
+      "to": "Hue",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "色像",
+      "to": "Hue",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "涉相",
+      "to": "Hue",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "饱和度",
+      "to": "Saturation",
+      "note": "发音/同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "包合度",
+      "to": "Saturation",
+      "note": "发音/同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "报合度",
+      "to": "Saturation",
+      "note": "发音/同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "色彩平衡",
+      "to": "Color Balance",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "色彩平横",
+      "to": "Color Balance",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "色调",
+      "to": "Tone",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "色掉",
+      "to": "Tone",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "滤镜",
+      "to": "Filter",
+      "note": "同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "虑镜",
+      "to": "Filter",
+      "note": "同音字混淆"
+    }
+  ],
+  "dropped_cjk_to_latin_count": 65,
+  "pruned_corrections": [
+    {
+      "pack": "dcc-3d",
+      "asr": "make",
+      "to": "Maya",
+      "note": "发音相似；仅在中文语境中匹配"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "mayor",
+      "to": "Maya",
+      "note": "发音相似"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "deform",
+      "to": "Deformer",
+      "note": "变形器系统总称"
+    },
+    {
+      "pack": "programming",
+      "asr": "bison",
+      "to": "Python",
+      "note": "发音相似"
+    },
+    {
+      "pack": "programming",
+      "asr": "unit test",
+      "to": "unittest",
+      "note": "Python 内置测试框架"
+    },
+    {
+      "pack": "programming",
+      "asr": "decoration",
+      "to": "Decorator",
+      "note": "装饰器模式"
+    },
+    {
+      "pack": "programming",
+      "asr": "变亮",
+      "to": "变量",
+      "note": "variable 的同音误识"
+    },
+    {
+      "pack": "programming",
+      "asr": "推算",
+      "to": "推导式",
+      "note": "comprehension"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "join",
+      "to": "joint",
+      "note": "骨骼/关节，常见拼写错误"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "pinned",
+      "to": "painted",
+      "note": "painted weights，Maya中手动绘制权重"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "inference",
+      "to": "influence",
+      "note": "影响（骨骼对顶点的影响范围）"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "子集",
+      "to": "子级",
+      "note": "child，层级关系中的下级"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "父集",
+      "to": "父级",
+      "note": "parent，层级关系中的上级"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "负极",
+      "to": "父级",
+      "note": "parent，同音字混淆（负极是电池术语）"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "音响",
+      "to": "影响",
+      "note": "influence，骨骼对顶点的影响范围"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "格子",
+      "to": "代码",
+      "note": "发音相似导致误识别"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "Cloud",
+      "to": "Claude",
+      "note": "Anthropic AI 模型"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "messy",
+      "to": "Meshy",
+      "note": "AI 3D 模型生成平台"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "lumen",
+      "to": "Luma AI",
+      "note": "AI 3D/视频生成平台"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "jenny",
+      "to": "Genie",
+      "note": "Luma AI 的 3D 生成工具"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "nerd",
+      "to": "NeRF",
+      "note": "神经辐射场 3D 重建"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "SC",
+      "to": "Stable Cascade",
+      "note": "Stability AI 3D 生成模型"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "白提无影影",
+      "to": "白盒无阴影",
+      "note": "white box no shadow"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "左侧打",
+      "to": "左侧图",
+      "note": "左侧参考图"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "兵器器",
+      "to": "编辑器",
+      "note": "editor"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "提词词",
+      "to": "提示词",
+      "note": "prompt"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "骑士词",
+      "to": "提示词",
+      "note": "prompt"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "收尾帧",
+      "to": "首尾帧",
+      "note": "帧动画起止标记"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "点心面",
+      "to": "点线面",
+      "note": "发音相似"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "穿束",
+      "to": "参数",
+      "note": "发音相似"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "kungfu",
+      "to": "ComfyUI",
+      "note": "发音相似，已知多种变体"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "接下号",
+      "to": "加号",
+      "note": "点击 + 按钮"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "声程",
+      "to": "生成",
+      "note": "generation，同音字混淆"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "退离",
+      "to": "推理",
+      "note": "inference，AI 推理阶段"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "权证",
+      "to": "权重",
+      "note": "weights，模型权重参数"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "扩展",
+      "to": "扩散",
+      "note": "diffusion，图像生成扩散模型"
+    },
+    {
+      "pack": "ai-generation",
+      "asr": "对器",
+      "to": "对齐",
+      "note": "alignment，训练中对齐（RLHF 等）"
+    },
+    {
+      "pack": "texturing",
+      "asr": "alchemy",
+      "to": "Alchemist",
+      "note": "Substance Alchemist 材质生成器"
+    },
+    {
+      "pack": "texturing",
+      "asr": "anchor",
+      "to": "Anchor Point",
+      "note": "Substance Painter 锚点系统"
+    },
+    {
+      "pack": "texturing",
+      "asr": "curvature",
+      "to": "Curvature Map",
+      "note": "曲率贴图"
+    },
+    {
+      "pack": "texturing",
+      "asr": "bagging",
+      "to": "Baking",
+      "note": "低模→高模烘焙通道"
+    },
+    {
+      "pack": "texturing",
+      "asr": "曲律",
+      "to": "曲率",
+      "note": "curvature map，同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "曲力",
+      "to": "曲率",
+      "note": "curvature map，同音字混淆"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "solid",
+      "to": "Solidify",
+      "note": "实体化修改器"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "geo",
+      "to": "Geometry Nodes",
+      "note": "发音相似"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "sculpt",
+      "to": "Sculpt Mode",
+      "note": "雕刻模式"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "sculp",
+      "to": "Sculpt Mode",
+      "note": "雕刻模式"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "grease",
+      "to": "Grease Pencil",
+      "note": "蜡笔 2D/3D 动画工具"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "shader",
+      "to": "Shader Editor",
+      "note": "着色器节点编辑器"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "细分区面",
+      "to": "细分曲面",
+      "note": "Subdivision Surface"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "设色器",
+      "to": "着色器",
+      "note": "Shader"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "射器",
+      "to": "着色器",
+      "note": "Shader"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "粒子系",
+      "to": "粒子系统",
+      "note": "Particle System"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "调动雕刻",
+      "to": "雕刻模式",
+      "note": "Sculpt Mode"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "集合节点",
+      "to": "几何节点",
+      "note": "Geometry Nodes"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "night",
+      "to": "Nanite",
+      "note": "虚拟化微多边形几何系统"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "chaos",
+      "to": "Chaos Physics",
+      "note": "物理破坏系统"
+    },
+    {
+      "pack": "realtime-game",
+      "asr": "behavior",
+      "to": "Behavior Tree",
+      "note": "行为树 AI 系统"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "solver node",
+      "to": "Solver",
+      "note": "解算器节点（循环递进计算）"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "group node",
+      "to": "Group",
+      "note": "几何体组（发音不完整）"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "flew",
+      "to": "FLIP",
+      "note": "流体仿真（Liquid Simulation）"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "volumes",
+      "to": "Volume",
+      "note": "体积（VDB 格式）"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "报炸",
+      "to": "爆炸",
+      "note": "explosion 同音字"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "standard",
+      "to": "Standard Brush",
+      "note": "标准笔刷（ZBrush 基础笔刷）"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "masking",
+      "to": "Mask",
+      "note": "遮罩，保护不受笔刷影响"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "spot light",
+      "to": "Spotlight",
+      "note": "聚光灯投影贴图工具"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "insert",
+      "to": "Insert Mesh",
+      "note": "插入网格笔刷"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "live",
+      "to": "Live Boolean",
+      "note": "实时布尔运算"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "alphas",
+      "to": "Alpha",
+      "note": "笔刷灰度图/纹理贴图"
+    },
+    {
+      "pack": "dcc-3d",
+      "asr": "臂刷",
+      "to": "笔刷",
+      "note": "Brush"
+    },
+    {
+      "pack": "texturing",
+      "asr": "select",
+      "to": "Selection",
+      "note": "选区工具"
+    },
+    {
+      "pack": "texturing",
+      "asr": "曾",
+      "to": "图层",
+      "note": "Layer，同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "图曾",
+      "to": "图层",
+      "note": "Layer，同音字混淆"
+    },
+    {
+      "pack": "texturing",
+      "asr": "臂刷",
+      "to": "笔刷",
+      "note": "Brush"
+    },
+    {
+      "pack": "texturing",
+      "asr": "逼刷",
+      "to": "笔刷",
+      "note": "Brush"
+    }
+  ],
+  "pruned_corrections_count": 75,
+  "official_titles": 115,
+  "title_aliases": 32
+}

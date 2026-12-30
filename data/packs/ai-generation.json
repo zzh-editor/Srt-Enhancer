@@ -1,0 +1,260 @@
+{
+  "schema": "srte-pack/v1",
+  "id": "ai-generation",
+  "name": "AI 生成（AI 3D / AI 图像与模型工具）",
+  "keywords": [
+    "type now",
+    "typenow",
+    "tapnow",
+    "hyper3d",
+    "rodin",
+    "nano banana",
+    "comfyui",
+    "stable diffusion",
+    "seedance",
+    "可灵",
+    "3d 生成",
+    "ai 生图",
+    "提示词",
+    "prompt",
+    "三视图",
+    "四视图",
+    "text to 3d",
+    "image to 3d",
+    "meshy",
+    "tripo",
+    "luma ai",
+    "luma genie",
+    "gaussian splatting",
+    "3dgs",
+    "nerf",
+    "omniverse",
+    "photogrammetry",
+    "wonder dynamics",
+    "sloyd",
+    "dream machine",
+    "stable cascade",
+    "controlnet",
+    "摄影测量",
+    "高斯泼溅"
+  ],
+  "search_context": "AI 3D generation tool",
+  "corrections": {
+    "30图": {
+      "to": "三视图",
+      "note": "多视图参考图"
+    },
+    "40图": {
+      "to": "四视图",
+      "note": "多视图参考图"
+    },
+    "ProForce": {
+      "to": "Perforce",
+      "note": "版本控制系统"
+    },
+    "TabDown": {
+      "to": "TapNow",
+      "note": "AI 生图工具"
+    },
+    "TertReference": {
+      "to": "PureRef",
+      "note": "参考图管理面板"
+    },
+    "control net": {
+      "to": "ControlNet 3D",
+      "note": "3D ControlNet 控制网络"
+    },
+    "control net 3D": {
+      "to": "ControlNet 3D",
+      "note": "3D ControlNet 控制网络"
+    },
+    "ctrl v": {
+      "to": "Ctrl+V",
+      "note": "快捷键（同理 ctrl+c/ctrl+z/ctrl+s 等）"
+    },
+    "ctrlv": {
+      "to": "Ctrl+V",
+      "note": "快捷键（同理 ctrl+c/ctrl+z/ctrl+s 等）"
+    },
+    "gauss splat": {
+      "to": "Gaussian Splatting",
+      "note": "3D 高斯泼溅重建"
+    },
+    "gaussian splat": {
+      "to": "Gaussian Splatting",
+      "note": "3D 高斯泼溅重建"
+    },
+    "luma": {
+      "to": "Luma AI",
+      "note": "AI 3D/视频生成平台"
+    },
+    "omni verse": {
+      "to": "Omniverse",
+      "note": "NVIDIA 3D 协作平台"
+    },
+    "omnyverse": {
+      "to": "Omniverse",
+      "note": "NVIDIA 3D 协作平台"
+    },
+    "photo gram": {
+      "to": "Photogrammetry",
+      "note": "摄影测量 3D 重建"
+    },
+    "photo grammetry": {
+      "to": "Photogrammetry",
+      "note": "摄影测量 3D 重建"
+    },
+    "point E": {
+      "to": "Point-E",
+      "note": "OpenAI 3D 点云生成"
+    },
+    "point e": {
+      "to": "Point-E",
+      "note": "OpenAI 3D 点云生成"
+    },
+    "pure ref": {
+      "to": "PureRef",
+      "note": "参考图管理面板"
+    },
+    "sloid": {
+      "to": "Sloyd",
+      "note": "参数化 3D 资产生成"
+    },
+    "sloide": {
+      "to": "Sloyd",
+      "note": "参数化 3D 资产生成"
+    },
+    "sloyed": {
+      "to": "Sloyd",
+      "note": "参数化 3D 资产生成"
+    },
+    "spline 3D": {
+      "to": "Spline",
+      "note": "交互式 3D 设计工具"
+    },
+    "tripa": {
+      "to": "Tripo",
+      "note": "缩写"
+    },
+    "triple 3d AI": {
+      "to": "Tripo 3D AI",
+      "note": "AI 3D 模型生成平台"
+    },
+    "type now": {
+      "to": "TapNow",
+      "note": "AI 生图工具"
+    },
+    "typenow": {
+      "to": "TapNow",
+      "note": "AI 生图工具"
+    },
+    "味调": {
+      "to": "微调",
+      "note": "fine-tuning"
+    },
+    "文理生成": {
+      "to": "纹理生成",
+      "note": "同音字混淆"
+    },
+    "讯练": {
+      "to": "训练",
+      "note": "training，同音字混淆"
+    },
+    "面素": {
+      "to": "面数",
+      "note": "发音不完整"
+    }
+  },
+  "casing": {
+    "claude": "Claude",
+    "gen": "Gen",
+    "legacy": "Legacy",
+    "meshy": "Meshy",
+    "native": "Native",
+    "point": "Point",
+    "rodin": "Rodin",
+    "tapnow": "TapNow",
+    "tripo": "Tripo",
+    "tripo 3d ai": "Tripo 3D AI"
+  },
+  "known_correct": [],
+  "contextual": {
+    "TabDown": [
+      {
+        "to": "TypeNow",
+        "note": "另一 AI 生图工具名候选；与 TapNow 冲突，按字幕语境区分，不自动替换"
+      }
+    ],
+    "TypeNode": [
+      {
+        "to": "TypeNow",
+        "note": "另一 AI 生图工具名候选；与 TapNow 冲突，按字幕语境区分，不自动替换"
+      }
+    ],
+    "type now": [
+      {
+        "to": "TypeNow",
+        "note": "另一 AI 生图工具名候选；与 TapNow 冲突，按字幕语境区分，不自动替换"
+      }
+    ],
+    "typenow": [
+      {
+        "to": "TypeNow",
+        "note": "另一 AI 生图工具名候选；与 TapNow 冲突，按字幕语境区分，不自动替换"
+      }
+    ]
+  },
+  "glosses": {
+    "Arnold": "渲染器",
+    "Blender": "三维建模软件",
+    "Blueprint": "蓝图可视化脚本",
+    "Chaos Physics": "物理破坏系统",
+    "Claude": "AI 助手",
+    "ComfyUI": "节点式 AI 生成工具",
+    "ControlNet 3D": "3D ControlNet 控制网络",
+    "Cycles": "路径追踪渲染器",
+    "Dream Machine": "Luma AI 视频生成模型",
+    "Eevee": "实时渲染引擎",
+    "Gaussian Splatting": "3D 高斯泼溅重建",
+    "Genie": "Luma AI 的 3D 生成工具",
+    "Geometry Nodes": "几何节点",
+    "Grease Pencil": "蜡笔 2D/3D 动画工具",
+    "Houdini": "特效与程序化建模软件",
+    "Hypergraph": "超级图表",
+    "Hypershade": "材质编辑器",
+    "Keyframe": "关键帧",
+    "Large Model": "AI 大语言模型",
+    "Luma AI": "AI 3D/视频生成平台",
+    "Lumen": "动态全局光照与反射系统",
+    "Maya": "三维动画软件",
+    "Meshy": "AI 3D 模型生成平台",
+    "Metahuman": "高保真数字人",
+    "Nanite": "虚拟化微多边形几何系统",
+    "NeRF": "神经辐射场 3D 重建",
+    "Niagara": "视觉特效粒子系统",
+    "Nuke": "合成软件",
+    "Omniverse": "NVIDIA 3D 协作平台",
+    "Perforce": "版本控制系统",
+    "Photogrammetry": "摄影测量 3D 重建",
+    "Photoshop": "图像处理软件",
+    "Playblast": "播放预览",
+    "Point-E": "OpenAI 3D 点云生成",
+    "PureRef": "参考图管理工具",
+    "Python": "编程语言",
+    "Sloyd": "参数化 3D 资产生成",
+    "Spline": "交互式 3D 设计工具",
+    "Stable Cascade": "Stability AI 3D 生成模型",
+    "Substance 3D": "材质贴图软件",
+    "Substance 3D Designer": "节点材质设计软件",
+    "Substance 3D Painter": "材质绘制软件",
+    "Substance 3D Sampler": "材质采集软件",
+    "Substance 3D Stager": "场景布景软件",
+    "TapNow": "AI 生图工具",
+    "Tripo 3D AI": "AI 3D 模型生成平台",
+    "Unreal Engine": "虚幻引擎",
+    "Wonder Dynamics": "AI 3D 动画工具",
+    "ZBrush": "数字雕刻软件",
+    "embedding": "嵌入",
+    "polyCube": "多边形立方体"
+  }
+}
